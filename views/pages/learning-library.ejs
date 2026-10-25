@@ -1,0 +1,34 @@
+<%- include('../partials/head', { page }) %>
+<div class="massive-page learning-library-page">
+  <section class="massive-hero learning-hero" data-reveal aria-label="Learning library introduction">
+    <div class="learning-hero-content">
+      <div class="eyebrow"><span aria-hidden="true">✳</span> LEARNING LIBRARY · STUDY PATHWAYS</div>
+      <h1>Learn the science <em>behind the feathers.</em></h1>
+      <p>A structured collection of bite-sized lessons for students, teachers, birdwatchers and curious readers. Explore anatomy, evolution, behaviour, habitats, migration, research methods and conservation.</p>
+      <div class="catalog-stats">
+        <div><strong><%= topics.length %></strong><span>learning modules</span></div>
+        <div><strong>8 min</strong><span>typical reading time</span></div>
+        <div><strong>Open</strong><span>self-guided study</span></div>
+      </div>
+      <div class="learning-hero-caption"><span class="learning-hero-caption-mark" aria-hidden="true">✳</span><span>FIELD STUDY STARTS WITH A LIVING LANDSCAPE</span></div>
+    </div>
+  </section>
+
+  <section class="topic-controls" aria-label="Filter learning lessons">
+    <label>Search lessons<input id="topic-search" type="search" placeholder="Search flight, habitat, field notes…"></label>
+    <label>Study area<select id="topic-category"><option value="">All study areas</option><% categories.forEach(c=>{ %><option value="<%= c.key %>"><%= c.label %></option><% }) %></select></label>
+  </section>
+
+  <section class="learning-topic-grid" id="learning-topic-grid" aria-label="Learning modules">
+    <% topics.forEach((topic,i)=>{ const category=categories.find(c=>c.key===topic.category); %>
+      <article class="learning-topic-card" data-topic-card data-category="<%= topic.category %>" data-search="<%= (topic.title+' '+topic.summary+' '+topic.category).toLowerCase() %>">
+        <div class="topic-card-top"><span><%= String(i+1).padStart(2,'0') %></span><span><%= category ? category.label : topic.category %></span></div>
+        <h2><a href="/learn/<%= topic.slug %>"><%= topic.title %></a></h2>
+        <p><%= topic.summary %></p>
+        <div class="topic-card-bottom"><span><%= topic.readingMinutes %> min read</span><a href="/learn/<%= topic.slug %>">Open lesson ↗</a></div>
+      </article>
+    <% }) %>
+  </section>
+  <div id="topic-no-results" class="no-results" hidden>No lessons match those filters.</div>
+</div>
+<%- include('../partials/footer') %>

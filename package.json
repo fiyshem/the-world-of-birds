@@ -1,0 +1,22 @@
+{
+  "name": "the-world-of-birds",
+  "version": "1.8.0",
+  "private": true,
+  "description": "A polished forest-green bird encyclopedia with 170 species photos, varied editorial imagery, forest-led learning library, study modules and field tools.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check data/site-data.js && node --check data/species-details.js && node --check public/js/main.js && node scripts/check-data.js && node scripts/check-templates.js && node scripts/check-styles.js && node scripts/check-layouts.js",
+    "check:photos": "node scripts/check-local-photos.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0"
+  }
+}

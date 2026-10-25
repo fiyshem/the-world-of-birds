@@ -1,0 +1,25 @@
+<%- include('../partials/head', { page }) %>
+<div class="article-page layout-<%= page.layout || 'editorial' %> accent-<%= page.accent || 'green' %>">
+  <%- include('../partials/page-intro', { page }) %>
+  <% if (page.stats && page.stats.length) { %>
+    <div class="stats-strip" data-reveal><% page.stats.forEach(stat => { %><div class="stat-cell"><strong><%= stat.value %></strong><span><%= stat.label %></span></div><% }) %></div>
+  <% } %>
+  <% if (page.callout) { %><aside class="editorial-callout" data-reveal><span class="callout-symbol" aria-hidden="true">✳</span><div><h2><%= page.callout.title %></h2><p><%= page.callout.text %></p></div></aside><% } %>
+  <div class="reading-layout">
+    <aside class="article-toc" aria-label="On this page"><div class="toc-label">IN THIS ARTICLE</div><nav><% (page.sections || []).forEach((s,i) => { %><a href="#<%= s.id %>"><span><%= String(i+1).padStart(2,'0') %></span><%= s.title %></a><% }) %></nav><a class="toc-top" href="#mainContent">↑ Back to beginning</a></aside>
+    <article class="article-body">
+      <% (page.sections || []).forEach((s,i) => { %>
+        <section class="content-section" id="<%= s.id %>" data-reveal>
+          <div class="section-number"><%= String(i+1).padStart(2,'0') %> <span>—</span></div>
+          <h2><%= s.title %></h2>
+          <% (s.paragraphs || []).forEach(p => { %><p><%= p %></p><% }) %>
+          <% if (s.bullets && s.bullets.length) { %><ul class="detail-list"><% s.bullets.forEach(b => { %><li><span class="list-tick">↗</span><span><%= b %></span></li><% }) %></ul><% } %>
+          <% if (s.table) { %><div class="table-wrap"><table><thead><tr><% s.table.headers.forEach(h => { %><th><%= h %></th><% }) %></tr></thead><tbody><% s.table.rows.forEach(row => { %><tr><% row.forEach(cell => { %><td><%= cell %></td><% }) %></tr><% }) %></tbody></table></div><% } %>
+        </section>
+      <% }) %>
+      <% if (page.references && page.references.length) { %><section class="reference-inline" data-reveal><h2>Sources to explore</h2><p>Use these primary references to check current assessments and supporting context.</p><ul><% page.references.forEach(ref => { %><li><a href="<%= ref.url %>" target="_blank" rel="noopener noreferrer"><%= ref.label %> ↗</a></li><% }) %></ul></section><% } %>
+    </article>
+  </div>
+  <% if (page.cards && page.cards.length) { %><section class="next-reading" data-reveal><div class="section-topline"><span>KEEP EXPLORING</span><a href="/resources">REFERENCE LIBRARY ↗</a></div><h2>Continue your field journey</h2><div class="feature-grid feature-grid-3"><% page.cards.forEach((item,i) => { %><a class="feature-card <%= item.image ? 'has-image' : 'text-card' %>" href="<%= item.href %>"><% if(item.image){ %><div class="feature-image"><img src="/photo/<%= item.image.photoName || 'bird-placeholder' %>" data-local-image="<%= item.image.photoName || 'bird-placeholder' %>" data-original-alt="<%= item.image.alt %>" alt="<%= item.image.alt %>" loading="lazy" ></div><% } %><div class="feature-card-copy"><span class="card-index">0<%= i+1 %> / <%= item.label || 'RELATED TOPIC' %></span><h3><%= item.title %></h3><p><%= item.text %></p><span class="card-arrow">Explore topic ↗</span></div></a><% }) %></div></section><% } %>
+</div>
+<%- include('../partials/footer') %>

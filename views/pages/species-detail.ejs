@@ -1,0 +1,28 @@
+<%- include('../partials/head', { page }) %>
+<div class="species-detail-page article-page accent-teal">
+  <div class="species-detail-topline"><a href="/species-encyclopedia">← All species</a><span>SPECIES SPOTLIGHT / FIELD REFERENCE</span></div>
+  <section class="species-detail-hero" data-reveal>
+    <div class="species-detail-copy">
+      <div class="eyebrow"><span class="eyebrow-mark">✳</span> <%= detail.group %> · <%= detail.range %></div>
+      <h1><%= detail.title %></h1>
+      <p class="species-scientific"><%= detail.scientific %></p>
+      <p class="species-detail-lede"><%= detail.intro %></p>
+      <div class="species-detail-actions"><a class="primary-cta" href="/conservation">Conservation context <span>↗</span></a><a class="secondary-cta" href="/field-guide">Field identification <span>↗</span></a></div>
+      <div class="species-assessment"><span class="status-dot status-dot--<%= detail.statusTone %>"></span><div><small>CONSERVATION NOTE</small><strong><%= detail.status %></strong><p>Check the linked primary assessment for the latest date, trend and regional context.</p></div></div>
+    </div>
+    <figure class="species-detail-art"><img src="/photo/<%= bird.image.photoName || 'bird-placeholder' %>" data-local-image="<%= bird.image.photoName || 'bird-placeholder' %>" data-original-alt="<%= bird.image.alt %>" alt="<%= bird.image.alt %>" loading="eager" fetchpriority="high"></figure>
+  </section>
+  <section class="species-facts-grid" data-reveal>
+    <div><span>01 / GROUP</span><strong><%= detail.group %></strong><small>Ecological grouping</small></div>
+    <div><span>02 / RANGE</span><strong><%= detail.range %></strong><small>Broad distribution note</small></div>
+    <div><span>03 / HABITAT</span><strong><%= detail.habitat %></strong><small>Habitat association</small></div>
+    <div><span>04 / DIET</span><strong><%= detail.diet %></strong><small>Typical food sources</small></div>
+  </section>
+  <section class="species-fieldmarks" data-reveal><div><span class="mini-label">IDENTIFICATION NOTES</span><h2>Look closely.<br><em>Then look again.</em></h2><p>Use several independent clues when identifying a bird. Age, sex, season, light, distance and local distribution can all change what you see.</p></div><ul><% detail.fieldMarks.forEach(mark => { %><li><span>↗</span><%= mark %></li><% }) %></ul></section>
+  <div class="reading-layout species-reading-layout"><aside class="article-toc"><div class="toc-label">ON THIS PAGE</div><nav><% detail.sections.forEach((section,i) => { %><a href="#<%= section.id %>"><span><%= String(i+1).padStart(2,'0') %></span><%= section.title %></a><% }) %><a href="#sources"><span>↗</span>Further reading</a></nav><a class="toc-top" href="/species-encyclopedia">Species index ↗</a></aside>
+    <article class="article-body species-detail-body"><% detail.sections.forEach((section,i) => { %><section class="content-section" id="<%= section.id %>" data-reveal><div class="section-number"><%= String(i+1).padStart(2,'0') %> <span>—</span></div><h2><%= section.title %></h2><% section.paragraphs.forEach(p => { %><p><%= p %></p><% }) %><% if (section.bullets && section.bullets.length) { %><ul class="detail-list"><% section.bullets.forEach(b => { %><li><span class="detail-bullet"></span><%= b %></li><% }) %></ul><% } %></section><% }) %>
+      <section class="content-section species-sources" id="sources" data-reveal><div class="section-number">↗ <span>—</span></div><h2>Sources and further reading</h2><p>Conservation categories, taxonomy and regional populations can change. Treat this page as an educational introduction, then verify specific claims against the linked organisation’s current record.</p><div class="species-source-links"><% detail.references.forEach(ref => { %><a href="<%= ref.url %>" target="_blank" rel="noopener noreferrer"><%= ref.label %> <span>↗</span></a><% }) %></div></section>
+    </article></div>
+  <section class="species-more-reading" data-reveal><div><span class="mini-label">CONTINUE EXPLORING</span><h2>One bird is part of<br><em>a wider living system.</em></h2></div><div class="species-more-links"><a href="/habitats"><span>01</span> Habitats & ecosystems ↗</a><a href="/ecology"><span>02</span> Birds and ecosystem function ↗</a><a href="/extinct-birds"><span>03</span> Extinction and recovery ↗</a></div></section>
+</div>
+<%- include('../partials/footer') %>

@@ -1,0 +1,48 @@
+<%- include('../partials/head', { page }) %>
+<div class="homepage accent-green">
+  <section class="home-hero" data-reveal>
+    <div class="home-hero-copy">
+      <div class="eyebrow"><span class="eyebrow-mark">✳</span> <%= page.eyebrow %></div>
+      <h1>The living world,<br><em>in every feather.</em></h1>
+      <p class="home-lede"><%= page.intro %></p>
+      <div class="home-hero-actions"><a class="primary-cta" href="/bird-science">Begin exploring <span>↗</span></a><a class="secondary-cta" href="/conservation">Why birds matter <span>↗</span></a></div>
+      <div class="home-hero-foot"><span class="tiny-orbit" aria-hidden="true">◌</span><span>ORNITHOLOGY · ECOLOGY · CONSERVATION</span></div>
+    </div>
+    <div class="home-hero-art">
+      <div class="hero-image-frame"><img src="/photo/<%= page.heroImage.photoName || 'bird-placeholder' %>" data-local-image="<%= page.heroImage.photoName || 'bird-placeholder' %>" data-original-alt="<%= page.heroImage.alt %>" alt="<%= page.heroImage.alt %>" loading="eager" fetchpriority="high"><div class="image-label"><span class="image-label-dot"></span> BIRD LIFE IN FOCUS <small>01 / FIELD STUDY</small></div></div>
+      <div class="floating-note note-top"><span class="note-glyph">✳</span><div><strong>Life in motion</strong><small>Flight · form · function</small></div></div>
+      <div class="floating-note note-bottom"><span class="note-number">11,000+</span><div><strong>A changing catalogue</strong><small>Species totals depend on taxonomy</small></div></div>
+      <div class="hero-vertical-caption">FIELD JOURNAL / NATURAL HISTORY</div>
+    </div>
+  </section>
+
+  <section class="home-stats" data-reveal><% page.stats.forEach(stat => { %><div class="home-stat"><strong><%= stat.value %></strong><span><%= stat.label %></span></div><% }) %><div class="home-stat text-stat"><strong>Always evolving</strong><span>Explore a living scientific framework</span></div></section>
+
+  <section class="home-intro-section" data-reveal>
+    <div class="editorial-side-label"><span>01</span> THE BIG PICTURE</div>
+    <div class="home-intro-copy"><div class="eyebrow">A WORLD OF ADAPTATIONS</div><h2>Small details.<br><em>Planet-scale stories.</em></h2><p><%= page.homeLead %></p><p>From a hummingbird hovering at a flower to a shorebird crossing oceans, the same fundamental questions recur: how does a body work, where can a species survive, and what happens when its environment changes?</p><a class="text-link" href="/evolution">Trace the story of birds <span>↗</span></a></div>
+    <div class="home-intro-cards"><% page.homeSections.forEach((item,i) => { %><article class="micro-story"><span class="micro-num">0<%= i+1 %></span><div><h3><%= item.title %></h3><p><%= item.text %></p></div></article><% }) %></div>
+  </section>
+
+  <section class="home-explore-section" data-reveal>
+    <div class="section-topline"><span>02 / THE ENCYCLOPEDIA</span><span>CHOOSE A TRAIL ↓</span></div>
+    <div class="home-section-heading"><h2>Find your next<br><em>field of curiosity.</em></h2><p>Science-led guides, regional stories and practical observation tools—connected through one shared reference.</p></div>
+    <div class="home-feature-grid"><% page.featured.forEach((item,i) => { %><a class="home-feature-card home-feature-<%= i+1 %>" href="<%= item.href %>"><div class="home-feature-image"><% if (item.image) { %><img src="/photo/<%= item.image.photoName || 'bird-placeholder' %>" data-local-image="<%= item.image.photoName || 'bird-placeholder' %>" data-original-alt="<%= item.image.alt %>" alt="<%= item.image.alt %>" loading="lazy" ><% } else { %><img src="/photo/<%= page.heroImage.photoName || 'bird-placeholder' %>" data-local-image="<%= page.heroImage.photoName || 'bird-placeholder' %>" data-original-alt="<%= page.heroImage.alt %>" alt="<%= page.heroImage.alt %>" loading="lazy" ><% } %><span class="image-index">0<%= i+1 %></span></div><div class="home-feature-copy"><span><%= item.label %></span><h3><%= item.title %></h3><p><%= item.text %></p><span class="feature-link">Open section ↗</span></div></a><% }) %></div>
+  </section>
+
+  <section class="home-tool-launchpad" data-reveal>
+    <div class="section-topline"><span>03 / FIELD TOOLS</span><span>TURN CURIOSITY INTO OBSERVATION ↓</span></div>
+    <div class="home-section-heading"><h2>Take the field<br><em>with a plan.</em></h2><p>Save your observations privately, compare species, plan around the seasons, and translate what you learn into practical conservation steps.</p></div>
+    <div class="home-tool-grid">
+      <a href="/birdwatching-notebook" class="home-tool-card"><span class="home-tool-number">TOOL 01</span><span class="home-tool-icon" aria-hidden="true">▣</span><h3>Birdwatching notebook</h3><p>Keep dated field notes in your browser and export them as CSV.</p><span class="home-tool-link">Open notebook ↗</span></a>
+      <a href="/species-comparison" class="home-tool-card"><span class="home-tool-number">TOOL 02</span><span class="home-tool-icon" aria-hidden="true">⇄</span><h3>Compare species</h3><p>Review two birds side by side across range, group and status notes.</p><span class="home-tool-link">Compare birds ↗</span></a>
+      <a href="/seasonal-calendar" class="home-tool-card"><span class="home-tool-number">TOOL 03</span><span class="home-tool-icon" aria-hidden="true">◷</span><h3>Seasonal calendar</h3><p>Choose a hemisphere and month to plan your next observation.</p><span class="home-tool-link">Plan a visit ↗</span></a>
+      <a href="/conservation-action" class="home-tool-card"><span class="home-tool-number">TOOL 04</span><span class="home-tool-icon" aria-hidden="true">✓</span><h3>Conservation action plan</h3><p>Build a practical local checklist and track your progress.</p><span class="home-tool-link">Choose actions ↗</span></a>
+    </div>
+  </section>
+
+  <section class="home-highlight-grid" data-reveal><% page.cards.forEach((item,i) => { %><a class="highlight-card highlight-card-<%= i+1 %>" href="<%= item.href %>"><div class="highlight-image"><img src="/photo/<%= item.image.photoName || 'bird-placeholder' %>" data-local-image="<%= item.image.photoName || 'bird-placeholder' %>" data-original-alt="<%= item.image.alt %>" alt="<%= item.image.alt %>" loading="lazy" ><span><%= item.label %></span></div><div class="highlight-copy"><span class="highlight-kicker">READ THE FEATURE</span><h2><%= item.title %></h2><p><%= item.text %></p><span class="text-link">Open feature ↗</span></div></a><% }) %></section>
+
+  <section class="home-method" data-reveal><div class="method-stamp">FIELD<br>NOTES<br><span>↗</span></div><div><div class="eyebrow">HOW TO USE THIS SITE</div><h2>Curiosity is the start.<br><em>Evidence is the compass.</em></h2></div><div class="method-copy"><p>Every species, number and conservation label deserves context. We connect broad explanations to sources, note when assessments change and treat uncertainty as part of good science—not as a weakness.</p><a class="primary-cta" href="/resources">Visit the reference desk <span>↗</span></a></div></section>
+</div>
+<%- include('../partials/footer') %>

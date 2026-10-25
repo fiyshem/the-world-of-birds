@@ -1,0 +1,31 @@
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand-block">
+        <a class="brand footer-brand" href="/" aria-label="The World of Birds home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 29c10-1 14-9 19-20 2 9 6 14 15 15-6 2-9 5-13 10-3 4-7 6-13 5 5-3 7-6 8-10-5 2-10 2-16 0Z"/><circle cx="31" cy="18" r="1.6"/></svg></span><span class="brand-text"><strong>WORLD <em>of</em> BIRDS</strong><small>FIELD NOTES · NATURAL HISTORY</small></span></a>
+        <p>A growing educational reference to bird diversity, anatomy, evolution, habitats, behaviour, research and conservation. Built for curious readers, learners and careful observers.</p>
+        <span class="footer-edition">BIRD ENCYCLOPEDIA · <%= birdCatalogueCount %> UNIQUE BIRD PROFILES</span>
+        <div class="footer-quick-links"><a href="/birds">Explore bird catalogue ↗</a><a href="/bird-photography">Bird photography & ethics ↗</a><a href="/conservation-action">Choose a conservation action ↗</a></div>
+      </div>
+      <div class="footer-link-group"><h3>Explore the world</h3><ul>
+        <li><a href="/world-atlas">World atlas</a></li><li><a href="/birds">All <%= birdCatalogueCount %> bird profiles</a></li><li><a href="/bird-photography">Bird photography & ethics</a></li><li><a href="/species-encyclopedia">Featured species encyclopedia</a></li><li><a href="/habitats">Habitats & ecosystems</a></li><li><a href="/ecology">Ecosystem function</a></li><li><a href="/migration">Migration & movement</a></li><li><a href="/migration-flyways">Global flyways</a></li><li><a href="/seasonal-calendar">Seasonal calendar</a></li><li><a href="/bird-friendly-cities">Bird-friendly cities</a></li>
+      </ul></div>
+      <div class="footer-link-group"><h3>Science & behaviour</h3><ul>
+        <li><a href="/bird-science">Bird science</a></li><li><a href="/evolution">Evolution & origins</a></li><li><a href="/classification">Classification & taxonomy</a></li><li><a href="/behaviour">Behaviour & intelligence</a></li><li><a href="/bird-sounds">Bird sounds</a></li><li><a href="/acoustic-monitoring">Acoustic monitoring</a></li><li><a href="/life-cycles">Nests, eggs & life cycles</a></li><li><a href="/extraordinary-birds">Extraordinary birds</a></li><li><a href="/glossary">Ornithology glossary</a></li>
+      </ul></div>
+      <div class="footer-link-group"><h3>Protect birds</h3><ul>
+        <li><a href="/conservation">Conservation science</a></li><li><a href="/extinct-birds">Extinct birds</a></li><li><a href="/conservation-action">Conservation action planner</a></li><li><a href="/backyard-birds">Birds around the home</a></li><li><a href="/climate-science">Climate & wildlife</a></li><li><a href="/human-world">Birds & people</a></li><li><a href="/citizen-science">Citizen science</a></li><li><a href="/resources">Scientific resources</a></li>
+      </ul></div>
+      <div class="footer-link-group"><h3>Field tools & learning</h3><ul>
+        <li><a href="/field-guide">Field guide</a></li><li><a href="/birdwatching-notebook">Birdwatching notebook</a></li><li><a href="/species-comparison">Compare species</a></li><li><a href="/bird-photography">Bird photography & ethics</a></li><li><a href="/learning-library"><%= learningTopicCount %> learning modules</a></li><li><a href="/learning-centre">Learning centre & quizzes</a></li>
+      </ul></div>
+      <div class="footer-link-group"><h3>Species spotlights</h3><ul><% species.forEach(bird => { %><li><a href="/species/<%= bird.slug %>"><%= bird.name %></a></li><% }) %><li><a href="/birds">Browse all <%= birdCatalogueCount %> profiles ↗</a></li></ul></div>
+    </div>
+    <div class="footer-stat-strip"><span><strong><%= educationalPageCount %></strong> learning & reference pages</span><span><strong><%= birdCatalogueCount %></strong> unique bird profiles</span><span><strong><%= learningTopicCount %></strong> guided lessons</span><span><strong>Open</strong> science, ecology & conservation</span></div>
+    <div class="footer-bottom"><span>THE WORLD OF BIRDS · EDUCATIONAL REFERENCE</span><span>Taxonomy, ranges and conservation assessments can change; consult the cited primary sources for current information.</span><a href="#mainContent" class="back-top">Back to top ↑</a></div>
+  </footer>
+</div>
+<script src="/js/main.js?v=6" defer></script>
+</body>
+</html>

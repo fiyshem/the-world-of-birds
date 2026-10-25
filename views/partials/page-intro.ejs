@@ -1,0 +1,15 @@
+<div class="article-heading-row">
+  <div class="article-heading-copy">
+    <div class="eyebrow"><span class="eyebrow-mark">✳</span><%= page.eyebrow || 'FIELD NOTES' %></div>
+    <h1><%= page.title %></h1>
+    <p class="article-lede"><%= page.intro %></p>
+    <div class="tag-row"><% (page.tags || []).forEach(tag => { %><span class="topic-tag"><%= tag %></span><% }) %></div>
+    <div class="article-meta"><span class="meta-dot"></span><span><%= page.readingMinutes || 6 %> MIN READ</span><span class="meta-divider">/</span><span>SCIENCE · NATURAL HISTORY</span></div>
+  </div>
+  <% if (page.heroImage) { %>
+  <figure class="article-hero-figure">
+    <img src="/photo/<%= page.heroImage.photoName || 'bird-placeholder' %>" data-local-image="<%= page.heroImage.photoName || 'bird-placeholder' %>" data-original-alt="<%= page.heroImage.alt %>" alt="<%= page.heroImage.alt %>" loading="eager" fetchpriority="high">
+    
+  </figure>
+  <% } %>
+</div>

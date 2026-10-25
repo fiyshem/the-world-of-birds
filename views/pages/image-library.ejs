@@ -1,0 +1,37 @@
+<%- include('../partials/head', { page }) %>
+<div class="massive-page image-library-page">
+  <section class="massive-hero image-library-hero" data-reveal>
+    <div class="eyebrow">LOCAL IMAGE WORKFLOW · PHOTO INDEX</div>
+    <h1>Build your <em>bird photo library.</em></h1>
+    <p>One consistent filename for every bird in the catalogue. Use the source-search link to find a suitable image, check its licence and attribution requirements, then save your chosen file in <code>public/img/</code>.</p>
+    <div class="catalog-stats">
+      <div><strong><%= birdCatalogue.length %></strong><span>unique bird records</span></div>
+      <div><strong>5</strong><span>photo extensions supported</span></div>
+      <div><strong>Local</strong><span>no remote photo dependency</span></div>
+    </div>
+    <div class="image-library-actions"><a class="primary-cta" href="/img/IMAGE-DOWNLOAD-LIST.csv" download>Download CSV checklist ↗</a><a class="secondary-cta" href="/img/IMAGE-DOWNLOAD-LIST.txt" download>Download text checklist ↗</a></div>
+  </section>
+  <section class="image-library-howto">
+    <div><span class="mini-label">01 / FIND</span><h2>Choose the right photograph</h2><p>Use the exact species name and scientific name to avoid selecting a similar-looking bird. Historical species should use properly identified historical illustrations or museum material.</p></div>
+    <div><span class="mini-label">02 / SAVE</span><h2>Keep the exact image key</h2><p>For example, save a kingfisher photo as <code>common-kingfisher.jpg</code> or <code>common-kingfisher.png</code>. Preserve the filename before the extension.</p></div>
+    <div><span class="mini-label">03 / CHECK</span><h2>Verify usage rights</h2><p>Wikimedia Commons provides licence and attribution details on each file page. Check those details before publishing or redistributing images.</p></div>
+  </section>
+  <section class="image-library-toolbar" aria-label="Filter bird image filenames">
+    <label>Search birds, scientific names or filename<input id="image-list-search" type="search" placeholder="Try snowy owl, Strigiformes, indian-roller…" autocomplete="off"></label>
+    <label>Bird group<select id="image-list-group"><option value="">All groups</option><% [...new Set(birdCatalogue.map(b=>b.group))].sort().forEach(group=>{ %><option value="<%= group %>"><%= group %></option><% }) %></select></label>
+    <p id="image-list-count" aria-live="polite"><%= birdCatalogue.length %> birds in the checklist</p>
+  </section>
+  <div class="image-checklist" id="image-checklist">
+    <% birdCatalogue.forEach((bird,index)=>{ const searchUrl='https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search='+encodeURIComponent(bird.name+' '+bird.scientific+' bird'); %>
+      <article class="image-check-row" data-image-row data-image-key="<%= bird.image %>" data-group="<%= bird.group %>" data-search="<%= (bird.name+' '+bird.scientific+' '+bird.image+' '+bird.group+' '+bird.range).toLowerCase() %>">
+        <span class="image-row-number"><%= String(index+1).padStart(3,'0') %></span>
+        <div class="image-row-species"><strong><a href="/birds/<%= bird.slug %>"><%= bird.name %></a></strong><em><%= bird.scientific %></em><small><%= bird.group %> · <%= bird.range %></small></div>
+        <div class="image-row-filename"><code><%= bird.image %>.jpg</code><small>Also accepts .jpeg, .png, .webp or .avif</small><small class="image-file-status" data-image-status>Checking local photo…</small></div>
+        <div class="image-row-actions"><button type="button" class="copy-filename" data-copy-filename="<%= bird.image %>.jpg">Copy filename</button><a href="<%= searchUrl %>" target="_blank" rel="noopener noreferrer">Find image ↗</a></div>
+      </article>
+    <% }) %>
+  </div>
+  <div class="no-results" id="image-list-empty" hidden><h2>No matching bird</h2><p>Try a shorter search or choose all groups.</p></div>
+  <section class="catalog-note image-library-note"><h2>Image folder location</h2><p>After extracting the ZIP, put downloaded photos in <code>D:\about_birds\public\img\</code>. Keep the filename keys lowercase and use a supported extension. The site uses raster photographs only. It tries the exact filename first; when a key is missing, it uses another available local bird photo. SVG illustrations are never used as content photos. The filename list below checks which matching photos are actually present in your local image folder.</p><p>Search links are discovery links, not blanket permission to reuse an image. Check each file's individual licence, attribution, modification and commercial-use requirements.</p><a href="/birds">Open the full 170-bird catalogue ↗</a></section>
+</div>
+<%- include('../partials/footer') %>

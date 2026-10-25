@@ -1,0 +1,8 @@
+<%- include('../partials/head', { page }) %>
+<div class="article-page resources-page accent-blue">
+  <%- include('../partials/page-intro', { page }) %>
+  <section class="resource-intro-band" data-reveal><span class="mini-label">SCIENTIFIC READING</span><h2>Follow the evidence<br><em>to its source.</em></h2><p>Start with trusted databases and institutional research. For fast-changing claims, check the publication date and the underlying assessment rather than relying on a copied summary.</p></section>
+  <section class="resource-grid" data-reveal><%page.resourceItems.forEach((resource,i)=>{ %><article class="resource-card"><div class="resource-card-top"><span class="resource-mark"><%=resource.mark%></span><span class="resource-index">R / <%=String(i+1).padStart(2,'0')%></span></div><span class="resource-type"><%=resource.type%></span><h3><%=resource.name%></h3><p><%=resource.description%></p><a href="<%=resource.url%>" target="_blank" rel="noopener noreferrer">Open source <span>↗</span></a></article><% }) %></section>
+  <div class="reading-layout"><aside class="article-toc"><div class="toc-label">RESEARCH METHODS</div><nav><%page.sections.forEach((s,i)=>{ %><a href="#<%=s.id%>"><span><%=String(i+1).padStart(2,'0')%></span><%=s.title%></a><% }) %></nav></aside><article class="article-body"><%page.sections.forEach((s,i)=>{ %><section class="content-section" id="<%=s.id%>" data-reveal><div class="section-number"><%=String(i+1).padStart(2,'0')%> <span>—</span></div><h2><%=s.title%></h2><%s.paragraphs.forEach(p=>{ %><p><%=p%></p><% }) %></section><% }) %></article></div>
+</div>
+<%- include('../partials/footer') %>

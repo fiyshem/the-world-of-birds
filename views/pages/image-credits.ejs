@@ -1,0 +1,20 @@
+<%- include('../partials/head', { page }) %>
+<div class="article-page image-credits-page accent-teal">
+  <section class="image-credits-intro" data-reveal>
+    <div class="eyebrow"><span class="eyebrow-mark">✳</span> REFERENCE DESK / PHOTOGRAPHY</div>
+    <h1><%= page.title %></h1>
+    <p class="article-lede"><%= page.intro %></p>
+    <p class="article-body">The site checks for a local photograph first, then verifies remote image URLs before displaying them, and finally uses a bundled SVG illustration if photography is unavailable. You can replace any illustration by placing a licensed photograph with the same base name in public/img. Record the photo creator, source and licence before publishing.</p>
+    <div class="tag-row"><span class="topic-tag">Local photo overrides</span><span class="topic-tag">Remote URL checks</span><span class="topic-tag">Licence links</span></div>
+  </section>
+  <section class="image-credit-grid" data-reveal aria-label="Image source credits">
+    <% images.forEach((image) => { %>
+      <article class="image-credit-card" data-photo-card>
+        <div class="image-credit-photo"><img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-local-image="<%= image.localName || 'bird-placeholder' %>" data-remote-src="<%= image.src %>" data-remote-fallbacks="<%= (image.fallbacks || []).join('|') %>" data-original-alt="<%= image.alt %>" data-generic-alt="General bird photograph fallback; not a verified image of this specific subject." data-image-source="<%= image.source %>" alt="<%= image.alt %>" loading="lazy"><span class="image-credit-status" data-image-status>Checking image link…</span></div>
+        <div class="image-credit-copy"><h2><%= image.alt %></h2><p><%= image.credit %></p><p class="license-note"><%= image.license %></p><a data-image-source-link href="<%= image.source %>" target="_blank" rel="noopener noreferrer">Open original source & licence ↗</a></div>
+      </article>
+    <% }) %>
+  </section>
+  <section class="content-section" data-reveal><h2>Before reusing a photograph</h2><p>Wikimedia Commons includes public-domain files and files with different Creative Commons conditions. An image hosted on Commons is not automatically public domain. Open its source page and follow the exact licence, creator attribution, link-back, and share-alike requirements if applicable. Unsplash's licence applies to images obtained from that service; it does not change the licence of a Commons photograph.</p><p><a href="https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia" target="_blank" rel="noopener noreferrer">Wikimedia Commons reuse guidance ↗</a> · <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash licence ↗</a></p></section>
+</div>
+<%- include('../partials/footer') %>

@@ -1,0 +1,181 @@
+WORLD OF BIRDS — IMAGE DOWNLOAD CHECKLIST
+========================================
+Unique bird profiles: 170
+For each bird, search for a correctly identified photograph, check the file page licence/attribution terms, then save it to public/img using the exact filename below.
+Extensions accepted by the website: .webp, .jpg, .jpeg, .png, .avif
+Example Windows path: D:\about_birds\public\img\bald-eagle.jpg
+
+NUMBER | REQUIRED FILENAME | BIRD / SCIENTIFIC NAME | IMAGE SEARCH URL
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+001 | african-grey-parrot.jpg | African grey parrot (Psittacus erithacus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=African+grey+parrot+Psittacus+erithacus+bird
+002 | african-penguin.jpg | African penguin (Spheniscus demersus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=African+penguin+Spheniscus+demersus+bird
+003 | american-crow.jpg | American crow (Corvus brachyrhynchos) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=American+crow+Corvus+brachyrhynchos+bird
+004 | american-flamingo.jpg | American flamingo (Phoenicopterus ruber) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=American+flamingo+Phoenicopterus+ruber+bird
+005 | american-kestrel.jpg | American kestrel (Falco sparverius) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=American+kestrel+Falco+sparverius+bird
+006 | american-robin.jpg | American robin (Turdus migratorius) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=American+robin+Turdus+migratorius+bird
+007 | andean-condor.jpg | Andean condor (Vultur gryphus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Andean+condor+Vultur+gryphus+bird
+008 | andean-flamingo.jpg | Andean flamingo (Phoenicoparrus andinus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Andean+flamingo+Phoenicoparrus+andinus+bird
+009 | anna-s-hummingbird.jpg | Anna's hummingbird (Calypte anna) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Anna%27s+hummingbird+Calypte+anna+bird
+010 | arctic-tern.jpg | Arctic tern (Sterna paradisaea) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Arctic+tern+Sterna+paradisaea+bird
+011 | asian-koel.jpg | Asian koel (Eudynamys scolopaceus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Asian+koel+Eudynamys+scolopaceus+bird
+012 | atlantic-canary.jpg | Atlantic canary (Serinus canaria) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Atlantic+canary+Serinus+canaria+bird
+013 | atlantic-puffin.jpg | Atlantic puffin (Fratercula arctica) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Atlantic+puffin+Fratercula+arctica+bird
+014 | bald-eagle.jpg | Bald eagle (Haliaeetus leucocephalus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Bald+eagle+Haliaeetus+leucocephalus+bird
+015 | bar-headed-goose.jpg | Bar-headed goose (Anser indicus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Bar-headed+goose+Anser+indicus+bird
+016 | bar-tailed-godwit.jpg | Bar-tailed godwit (Limosa lapponica) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Bar-tailed+godwit+Limosa+lapponica+bird
+017 | barn-owl.jpg | Barn owl (Tyto alba) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Barn+owl+Tyto+alba+bird
+018 | barn-swallow.jpg | Barn swallow (Hirundo rustica) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Barn+swallow+Hirundo+rustica+bird
+019 | bearded-vulture.jpg | Bearded vulture (Gypaetus barbatus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Bearded+vulture+Gypaetus+barbatus+bird
+020 | bee-hummingbird.jpg | Bee hummingbird (Mellisuga helenae) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Bee+hummingbird+Mellisuga+helenae+bird
+021 | belted-kingfisher.jpg | Belted kingfisher (Megaceryle alcyon) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Belted+kingfisher+Megaceryle+alcyon+bird
+022 | black-drongo.jpg | Black drongo (Dicrurus macrocercus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Black+drongo+Dicrurus+macrocercus+bird
+023 | black-kite.jpg | Black kite (Milvus migrans) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Black+kite+Milvus+migrans+bird
+024 | black-skimmer.jpg | Black skimmer (Rynchops niger) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Black+skimmer+Rynchops+niger+bird
+025 | black-necked-grebe.jpg | Black-necked grebe (Podiceps nigricollis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Black-necked+grebe+Podiceps+nigricollis+bird
+026 | black-necked-stork.jpg | Black-necked stork (Ephippiorhynchus asiaticus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Black-necked+stork+Ephippiorhynchus+asiaticus+bird
+027 | black-tailed-godwit.jpg | Black-tailed godwit (Limosa limosa) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Black-tailed+godwit+Limosa+limosa+bird
+028 | black-winged-stilt.jpg | Black-winged stilt (Himantopus himantopus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Black-winged+stilt+Himantopus+himantopus+bird
+029 | blue-jay.jpg | Blue jay (Cyanocitta cristata) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Blue+jay+Cyanocitta+cristata+bird
+030 | blue-tit.jpg | Blue tit (Cyanistes caeruleus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Blue+tit+Cyanistes+caeruleus+bird
+031 | blue-and-yellow-macaw.jpg | Blue-and-yellow macaw (Ara ararauna) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Blue-and-yellow+macaw+Ara+ararauna+bird
+032 | blue-footed-booby.jpg | Blue-footed booby (Sula nebouxii) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Blue-footed+booby+Sula+nebouxii+bird
+033 | brown-pelican.jpg | Brown pelican (Pelecanus occidentalis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Brown+pelican+Pelecanus+occidentalis+bird
+034 | budgerigar.jpg | Budgerigar (Melopsittacus undulatus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Budgerigar+Melopsittacus+undulatus+bird
+035 | burrowing-owl.jpg | Burrowing owl (Athene cunicularia) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Burrowing+owl+Athene+cunicularia+bird
+036 | california-condor.jpg | California condor (Gymnogyps californianus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=California+condor+Gymnogyps+californianus+bird
+037 | canada-goose.jpg | Canada goose (Branta canadensis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Canada+goose+Branta+canadensis+bird
+038 | carrion-crow.jpg | Carrion crow (Corvus corone) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Carrion+crow+Corvus+corone+bird
+039 | clark-s-nutcracker.jpg | Clark's nutcracker (Nucifraga columbiana) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Clark%27s+nutcracker+Nucifraga+columbiana+bird
+040 | cockatiel.jpg | Cockatiel (Nymphicus hollandicus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Cockatiel+Nymphicus+hollandicus+bird
+041 | common-blackbird.jpg | Common blackbird (Turdus merula) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+blackbird+Turdus+merula+bird
+042 | common-chaffinch.jpg | Common chaffinch (Fringilla coelebs) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+chaffinch+Fringilla+coelebs+bird
+043 | common-crane.jpg | Common crane (Grus grus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+crane+Grus+grus+bird
+044 | common-cuckoo.jpg | Common cuckoo (Cuculus canorus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+cuckoo+Cuculus+canorus+bird
+045 | common-kingfisher.jpg | Common kingfisher (Alcedo atthis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+kingfisher+Alcedo+atthis+bird
+046 | common-loon.jpg | Common loon (Gavia immer) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+loon+Gavia+immer+bird
+047 | common-myna.jpg | Common myna (Acridotheres tristis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+myna+Acridotheres+tristis+bird
+048 | common-nightingale.jpg | Common nightingale (Luscinia megarhynchos) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+nightingale+Luscinia+megarhynchos+bird
+049 | common-quail.jpg | Common quail (Coturnix coturnix) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+quail+Coturnix+coturnix+bird
+050 | common-raven.jpg | Common raven (Corvus corax) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+raven+Corvus+corax+bird
+051 | common-sandpiper.jpg | Common sandpiper (Actitis hypoleucos) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+sandpiper+Actitis+hypoleucos+bird
+052 | common-starling.jpg | Common starling (Sturnus vulgaris) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+starling+Sturnus+vulgaris+bird
+053 | common-swift.jpg | Common swift (Apus apus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+swift+Apus+apus+bird
+054 | common-wood-pigeon.jpg | Common wood pigeon (Columba palumbus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Common+wood+pigeon+Columba+palumbus+bird
+055 | crested-auklet.jpg | Crested auklet (Aethia cristatella) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Crested+auklet+Aethia+cristatella+bird
+056 | dodo.jpg | Dodo (Raphus cucullatus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Dodo+Raphus+cucullatus+bird
+057 | egyptian-vulture.jpg | Egyptian vulture (Neophron percnopterus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Egyptian+vulture+Neophron+percnopterus+bird
+058 | elephant-bird.jpg | Elephant bird (Aepyornithidae) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Elephant+bird+Aepyornithidae+bird
+059 | emperor-penguin.jpg | Emperor penguin (Aptenodytes forsteri) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Emperor+penguin+Aptenodytes+forsteri+bird
+060 | emu.jpg | Emu (Dromaius novaehollandiae) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Emu+Dromaius+novaehollandiae+bird
+061 | eurasian-eagle-owl.jpg | Eurasian eagle-owl (Bubo bubo) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Eurasian+eagle-owl+Bubo+bubo+bird
+062 | eurasian-jay.jpg | Eurasian jay (Garrulus glandarius) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Eurasian+jay+Garrulus+glandarius+bird
+063 | eurasian-magpie.jpg | Eurasian magpie (Pica pica) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Eurasian+magpie+Pica+pica+bird
+064 | european-bee-eater.jpg | European bee-eater (Merops apiaster) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=European+bee-eater+Merops+apiaster+bird
+065 | european-robin.jpg | European robin (Erithacus rubecula) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=European+robin+Erithacus+rubecula+bird
+066 | golden-eagle.jpg | Golden eagle (Aquila chrysaetos) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Golden+eagle+Aquila+chrysaetos+bird
+067 | golden-pheasant.jpg | Golden pheasant (Chrysolophus pictus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Golden+pheasant+Chrysolophus+pictus+bird
+068 | goldfinch.jpg | Goldfinch (Carduelis carduelis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Goldfinch+Carduelis+carduelis+bird
+069 | great-auk.jpg | Great auk (Pinguinus impennis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Great+auk+Pinguinus+impennis+bird
+070 | great-blue-heron.jpg | Great blue heron (Ardea herodias) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Great+blue+heron+Ardea+herodias+bird
+071 | great-crested-grebe.jpg | Great crested grebe (Podiceps cristatus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Great+crested+grebe+Podiceps+cristatus+bird
+072 | great-egret.jpg | Great egret (Ardea alba) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Great+egret+Ardea+alba+bird
+073 | great-grey-owl.jpg | Great grey owl (Strix nebulosa) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Great+grey+owl+Strix+nebulosa+bird
+074 | great-hornbill.jpg | Great hornbill (Buceros bicornis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Great+hornbill+Buceros+bicornis+bird
+075 | great-horned-owl.jpg | Great horned owl (Bubo virginianus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Great+horned+owl+Bubo+virginianus+bird
+076 | great-indian-bustard.jpg | Great Indian bustard (Ardeotis nigriceps) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Great+Indian+bustard+Ardeotis+nigriceps+bird
+077 | great-skua.jpg | Great skua (Stercorarius skua) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Great+skua+Stercorarius+skua+bird
+078 | great-spotted-woodpecker.jpg | Great spotted woodpecker (Dendrocopos major) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Great+spotted+woodpecker+Dendrocopos+major+bird
+079 | great-tit.jpg | Great tit (Parus major) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Great+tit+Parus+major+bird
+080 | greater-adjutant.jpg | Greater adjutant (Leptoptilos dubius) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Greater+adjutant+Leptoptilos+dubius+bird
+081 | greater-flamingo.jpg | Greater flamingo (Phoenicopterus roseus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Greater+flamingo+Phoenicopterus+roseus+bird
+082 | greater-rhea.jpg | Greater rhea (Rhea americana) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Greater+rhea+Rhea+americana+bird
+083 | greater-roadrunner.jpg | Greater roadrunner (Geococcyx californianus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Greater+roadrunner+Geococcyx+californianus+bird
+084 | green-woodpecker.jpg | Green woodpecker (Picus viridis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Green+woodpecker+Picus+viridis+bird
+085 | grey-crowned-crane.jpg | Grey crowned crane (Balearica regulorum) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Grey+crowned+crane+Balearica+regulorum+bird
+086 | grey-heron.jpg | Grey heron (Ardea cinerea) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Grey+heron+Ardea+cinerea+bird
+087 | haast-s-eagle.jpg | Haast's eagle (Hieraaetus moorei) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Haast%27s+eagle+Hieraaetus+moorei+bird
+088 | harpy-eagle.jpg | Harpy eagle (Harpia harpyja) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Harpy+eagle+Harpia+harpyja+bird
+089 | hoatzin.jpg | Hoatzin (Opisthocomus hoazin) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Hoatzin+Opisthocomus+hoazin+bird
+090 | hoopoe.jpg | Hoopoe (Upupa epops) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Hoopoe+Upupa+epops+bird
+091 | house-martin.jpg | House martin (Delichon urbicum) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=House+martin+Delichon+urbicum+bird
+092 | house-sparrow.jpg | House sparrow (Passer domesticus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=House+sparrow+Passer+domesticus+bird
+093 | hyacinth-macaw.jpg | Hyacinth macaw (Anodorhynchus hyacinthinus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Hyacinth+macaw+Anodorhynchus+hyacinthinus+bird
+094 | indian-paradise-flycatcher.jpg | Indian paradise flycatcher (Terpsiphone paradisi) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Indian+paradise+flycatcher+Terpsiphone+paradisi+bird
+095 | indian-peafowl.jpg | Indian peafowl (Pavo cristatus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Indian+peafowl+Pavo+cristatus+bird
+096 | indian-roller.jpg | Indian roller (Coracias benghalensis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Indian+roller+Coracias+benghalensis+bird
+097 | ivory-billed-woodpecker.jpg | Ivory-billed woodpecker (Campephilus principalis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Ivory-billed+woodpecker+Campephilus+principalis+bird
+098 | kea.jpg | Kea (Nestor notabilis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Kea+Nestor+notabilis+bird
+099 | killdeer.jpg | Killdeer (Charadrius vociferus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Killdeer+Charadrius+vociferus+bird
+100 | king-penguin.jpg | King penguin (Aptenodytes patagonicus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=King+penguin+Aptenodytes+patagonicus+bird
+101 | kori-bustard.jpg | Kori bustard (Ardeotis kori) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Kori+bustard+Ardeotis+kori+bird
+102 | kakapo.jpg | Kākāpō (Strigops habroptilus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=K%C4%81k%C4%81p%C5%8D+Strigops+habroptilus+bird
+103 | laughing-dove.jpg | Laughing dove (Spilopelia senegalensis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Laughing+dove+Spilopelia+senegalensis+bird
+104 | laughing-kookaburra.jpg | Laughing kookaburra (Dacelo novaeguineae) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Laughing+kookaburra+Dacelo+novaeguineae+bird
+105 | lilac-breasted-roller.jpg | Lilac-breasted roller (Coracias caudatus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Lilac-breasted+roller+Coracias+caudatus+bird
+106 | little-bustard.jpg | Little bustard (Tetrax tetrax) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Little+bustard+Tetrax+tetrax+bird
+107 | little-owl.jpg | Little owl (Athene noctua) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Little+owl+Athene+noctua+bird
+108 | little-penguin.jpg | Little penguin (Eudyptula minor) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Little+penguin+Eudyptula+minor+bird
+109 | magnificent-frigatebird.jpg | Magnificent frigatebird (Fregata magnificens) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Magnificent+frigatebird+Fregata+magnificens+bird
+110 | mallard.jpg | Mallard (Anas platyrhynchos) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Mallard+Anas+platyrhynchos+bird
+111 | mandarin-duck.jpg | Mandarin duck (Aix galericulata) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Mandarin+duck+Aix+galericulata+bird
+112 | marabou-stork.jpg | Marabou stork (Leptoptilos crumenifer) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Marabou+stork+Leptoptilos+crumenifer+bird
+113 | moa.jpg | Moa (Dinornithiformes) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Moa+Dinornithiformes+bird
+114 | monk-parakeet.jpg | Monk parakeet (Myiopsitta monachus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Monk+parakeet+Myiopsitta+monachus+bird
+115 | mute-swan.jpg | Mute swan (Cygnus olor) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Mute+swan+Cygnus+olor+bird
+116 | new-caledonian-crow.jpg | New Caledonian crow (Corvus moneduloides) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=New+Caledonian+crow+Corvus+moneduloides+bird
+117 | nicobar-pigeon.jpg | Nicobar pigeon (Caloenas nicobarica) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Nicobar+pigeon+Caloenas+nicobarica+bird
+118 | north-island-brown-kiwi.jpg | North Island brown kiwi (Apteryx mantelli) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=North+Island+brown+kiwi+Apteryx+mantelli+bird
+119 | northern-cardinal.jpg | Northern cardinal (Cardinalis cardinalis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Northern+cardinal+Cardinalis+cardinalis+bird
+120 | northern-flicker.jpg | Northern flicker (Colaptes auratus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Northern+flicker+Colaptes+auratus+bird
+121 | northern-gannet.jpg | Northern gannet (Morus bassanus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Northern+gannet+Morus+bassanus+bird
+122 | northern-pintail.jpg | Northern pintail (Anas acuta) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Northern+pintail+Anas+acuta+bird
+123 | osprey.jpg | Osprey (Pandion haliaetus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Osprey+Pandion+haliaetus+bird
+124 | ostrich.jpg | Ostrich (Struthio camelus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Ostrich+Struthio+camelus+bird
+125 | pallas-s-fish-eagle.jpg | Pallas's fish eagle (Haliaeetus leucoryphus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Pallas%27s+fish+eagle+Haliaeetus+leucoryphus+bird
+126 | passenger-pigeon.jpg | Passenger pigeon (Ectopistes migratorius) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Passenger+pigeon+Ectopistes+migratorius+bird
+127 | peregrine-falcon.jpg | Peregrine falcon (Falco peregrinus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Peregrine+falcon+Falco+peregrinus+bird
+128 | pied-avocet.jpg | Pied avocet (Recurvirostra avosetta) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Pied+avocet+Recurvirostra+avosetta+bird
+129 | pileated-woodpecker.jpg | Pileated woodpecker (Dryocopus pileatus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Pileated+woodpecker+Dryocopus+pileatus+bird
+130 | rainbow-lorikeet.jpg | Rainbow lorikeet (Trichoglossus moluccanus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Rainbow+lorikeet+Trichoglossus+moluccanus+bird
+131 | red-kite.jpg | Red kite (Milvus milvus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Red+kite+Milvus+milvus+bird
+132 | red-knot.jpg | Red knot (Calidris canutus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Red+knot+Calidris+canutus+bird
+133 | red-tailed-hawk.jpg | Red-tailed hawk (Buteo jamaicensis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Red-tailed+hawk+Buteo+jamaicensis+bird
+134 | red-wattled-lapwing.jpg | Red-wattled lapwing (Vanellus indicus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Red-wattled+lapwing+Vanellus+indicus+bird
+135 | resplendent-quetzal.jpg | Resplendent quetzal (Pharomachrus mocinno) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Resplendent+quetzal+Pharomachrus+mocinno+bird
+136 | rhinoceros-hornbill.jpg | Rhinoceros hornbill (Buceros rhinoceros) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Rhinoceros+hornbill+Buceros+rhinoceros+bird
+137 | ring-necked-pheasant.jpg | Ring-necked pheasant (Phasianus colchicus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Ring-necked+pheasant+Phasianus+colchicus+bird
+138 | rock-pigeon.jpg | Rock pigeon (Columba livia) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Rock+pigeon+Columba+livia+bird
+139 | roseate-spoonbill.jpg | Roseate spoonbill (Platalea ajaja) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Roseate+spoonbill+Platalea+ajaja+bird
+140 | ruby-throated-hummingbird.jpg | Ruby-throated hummingbird (Archilochus colubris) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Ruby-throated+hummingbird+Archilochus+colubris+bird
+141 | sandhill-crane.jpg | Sandhill crane (Antigone canadensis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Sandhill+crane+Antigone+canadensis+bird
+142 | sarus-crane.jpg | Sarus crane (Antigone antigone) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Sarus+crane+Antigone+antigone+bird
+143 | scarlet-ibis.jpg | Scarlet ibis (Eudocimus ruber) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Scarlet+ibis+Eudocimus+ruber+bird
+144 | scarlet-macaw.jpg | Scarlet macaw (Ara macao) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Scarlet+macaw+Ara+macao+bird
+145 | secretarybird.jpg | Secretarybird (Sagittarius serpentarius) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Secretarybird+Sagittarius+serpentarius+bird
+146 | shoebill.jpg | Shoebill (Balaeniceps rex) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Shoebill+Balaeniceps+rex+bird
+147 | snow-petrel.jpg | Snow petrel (Pagodroma nivea) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Snow+petrel+Pagodroma+nivea+bird
+148 | snowy-owl.jpg | Snowy owl (Bubo scandiacus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Snowy+owl+Bubo+scandiacus+bird
+149 | southern-cassowary.jpg | Southern cassowary (Casuarius casuarius) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Southern+cassowary+Casuarius+casuarius+bird
+150 | spoon-billed-sandpiper.jpg | Spoon-billed sandpiper (Calidris pygmaea) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Spoon-billed+sandpiper+Calidris+pygmaea+bird
+151 | spot-billed-pelican.jpg | Spot-billed pelican (Pelecanus philippensis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Spot-billed+pelican+Pelecanus+philippensis+bird
+152 | sulphur-crested-cockatoo.jpg | Sulphur-crested cockatoo (Cacatua galerita) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Sulphur-crested+cockatoo+Cacatua+galerita+bird
+153 | superb-lyrebird.jpg | Superb lyrebird (Menura novaehollandiae) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Superb+lyrebird+Menura+novaehollandiae+bird
+154 | superb-starling.jpg | Superb starling (Lamprotornis superbus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Superb+starling+Lamprotornis+superbus+bird
+155 | sword-billed-hummingbird.jpg | Sword-billed hummingbird (Ensifera ensifera) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Sword-billed+hummingbird+Ensifera+ensifera+bird
+156 | tawny-owl.jpg | Tawny owl (Strix aluco) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Tawny+owl+Strix+aluco+bird
+157 | toco-toucan.jpg | Toco toucan (Ramphastos toco) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Toco+toucan+Ramphastos+toco+bird
+158 | trumpeter-swan.jpg | Trumpeter swan (Cygnus buccinator) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Trumpeter+swan+Cygnus+buccinator+bird
+159 | turkey-vulture.jpg | Turkey vulture (Cathartes aura) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Turkey+vulture+Cathartes+aura+bird
+160 | victoria-crowned-pigeon.jpg | Victoria crowned pigeon (Goura victoria) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Victoria+crowned+pigeon+Goura+victoria+bird
+161 | wandering-albatross.jpg | Wandering albatross (Diomedea exulans) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Wandering+albatross+Diomedea+exulans+bird
+162 | white-stork.jpg | White stork (Ciconia ciconia) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=White+stork+Ciconia+ciconia+bird
+163 | white-tailed-eagle.jpg | White-tailed eagle (Haliaeetus albicilla) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=White-tailed+eagle+Haliaeetus+albicilla+bird
+164 | white-throated-kingfisher.jpg | White-throated kingfisher (Halcyon smyrnensis) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=White-throated+kingfisher+Halcyon+smyrnensis+bird
+165 | whooping-crane.jpg | Whooping crane (Grus americana) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Whooping+crane+Grus+americana+bird
+166 | wild-turkey.jpg | Wild turkey (Meleagris gallopavo) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Wild+turkey+Meleagris+gallopavo+bird
+167 | willow-tit.jpg | Willow tit (Poecile montanus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Willow+tit+Poecile+montanus+bird
+168 | wompoo-fruit-dove.jpg | Wompoo fruit dove (Ptilinopus magnificus) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Wompoo+fruit+dove+Ptilinopus+magnificus+bird
+169 | wood-duck.jpg | Wood duck (Aix sponsa) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Wood+duck+Aix+sponsa+bird
+170 | zebra-finch.jpg | Zebra finch (Taeniopygia guttata) | https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Zebra+finch+Taeniopygia+guttata+bird
+
+Important: a search link is not permission to reuse every result. Verify each image file page and retain attribution/licence details where required.

@@ -1,0 +1,4592 @@
+[
+  {
+    "slug": "african-grey-parrot",
+    "name": "African grey parrot",
+    "scientific": "Psittacus erithacus",
+    "group": "Parrot",
+    "range": "West and Central Africa",
+    "habitat": "Lowland rainforest",
+    "diet": "Seeds, nuts and fruit",
+    "status": "Check current assessment",
+    "image": "african-grey-parrot",
+    "imageAlt": "African grey parrot, Psittacus erithacus, in a natural habitat",
+    "summary": "African grey parrot is a parrot associated with lowland rainforest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Psittacus erithacus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "african-penguin",
+    "name": "African penguin",
+    "scientific": "Spheniscus demersus",
+    "group": "Penguin",
+    "range": "Southern Africa",
+    "habitat": "Coastal islands and ocean",
+    "diet": "Fish and squid",
+    "status": "Critically Endangered",
+    "image": "african-penguin",
+    "imageAlt": "African penguin, Spheniscus demersus, in a natural habitat",
+    "summary": "African penguin is a penguin associated with coastal islands and ocean. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Spheniscus demersus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "american-crow",
+    "name": "American crow",
+    "scientific": "Corvus brachyrhynchos",
+    "group": "Corvid",
+    "range": "North America",
+    "habitat": "Woodland, farmland and cities",
+    "diet": "Omnivorous",
+    "status": "Check current assessment",
+    "image": "american-crow",
+    "imageAlt": "American crow, Corvus brachyrhynchos, in a natural habitat",
+    "summary": "American crow is a corvid associated with woodland, farmland and cities. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Corvus brachyrhynchos"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "american-flamingo",
+    "name": "American flamingo",
+    "scientific": "Phoenicopterus ruber",
+    "group": "Flamingo",
+    "range": "Caribbean and nearby Americas",
+    "habitat": "Saline lagoons and mudflats",
+    "diet": "Algae and small invertebrates",
+    "status": "Check current assessment",
+    "image": "american-flamingo",
+    "imageAlt": "American flamingo, Phoenicopterus ruber, in a natural habitat",
+    "summary": "American flamingo is a flamingo associated with saline lagoons and mudflats. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Phoenicopterus ruber"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "american-kestrel",
+    "name": "American kestrel",
+    "scientific": "Falco sparverius",
+    "group": "Falcon",
+    "range": "North and South America",
+    "habitat": "Open country and farmland",
+    "diet": "Insects and small vertebrates",
+    "status": "Check current assessment",
+    "image": "american-kestrel",
+    "imageAlt": "American kestrel, Falco sparverius, in a natural habitat",
+    "summary": "American kestrel is a falcon associated with open country and farmland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Falco sparverius"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "american-robin",
+    "name": "American robin",
+    "scientific": "Turdus migratorius",
+    "group": "Thrush",
+    "range": "North America",
+    "habitat": "Woodland, lawns and gardens",
+    "diet": "Earthworms, insects and fruit",
+    "status": "Check current assessment",
+    "image": "american-robin",
+    "imageAlt": "American robin, Turdus migratorius, in a natural habitat",
+    "summary": "American robin is a thrush associated with woodland, lawns and gardens. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Turdus migratorius"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "andean-condor",
+    "name": "Andean condor",
+    "scientific": "Vultur gryphus",
+    "group": "Vulture",
+    "range": "Andes and Pacific coast of South America",
+    "habitat": "High mountains and open country",
+    "diet": "Carrion",
+    "status": "Check current assessment",
+    "image": "andean-condor",
+    "imageAlt": "Andean condor, Vultur gryphus, in a natural habitat",
+    "summary": "Andean condor is a vulture associated with high mountains and open country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Vultur gryphus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "andean-flamingo",
+    "name": "Andean flamingo",
+    "scientific": "Phoenicoparrus andinus",
+    "group": "Flamingo",
+    "range": "High Andes",
+    "habitat": "Saline lakes and salt flats",
+    "diet": "Algae and small aquatic organisms",
+    "status": "Check current assessment",
+    "image": "andean-flamingo",
+    "imageAlt": "Andean flamingo, Phoenicoparrus andinus, in a natural habitat",
+    "summary": "Andean flamingo is a flamingo associated with saline lakes and salt flats. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Phoenicoparrus andinus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "anna-s-hummingbird",
+    "name": "Anna's hummingbird",
+    "scientific": "Calypte anna",
+    "group": "Hummingbird",
+    "range": "Western North America",
+    "habitat": "Chaparral, gardens and woodland",
+    "diet": "Nectar and insects",
+    "status": "Check current assessment",
+    "image": "anna-s-hummingbird",
+    "imageAlt": "Anna's hummingbird, Calypte anna, in a natural habitat",
+    "summary": "Anna's hummingbird is a hummingbird associated with chaparral, gardens and woodland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Calypte anna"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "arctic-tern",
+    "name": "Arctic tern",
+    "scientific": "Sterna paradisaea",
+    "group": "Seabird",
+    "range": "Arctic and sub-Arctic; migrates to Antarctic waters",
+    "habitat": "Coasts and open ocean",
+    "diet": "Small fish and invertebrates",
+    "status": "Check current assessment",
+    "image": "arctic-tern",
+    "imageAlt": "Arctic tern, Sterna paradisaea, in a natural habitat",
+    "summary": "Arctic tern is a seabird associated with coasts and open ocean. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Sterna paradisaea"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "asian-koel",
+    "name": "Asian koel",
+    "scientific": "Eudynamys scolopaceus",
+    "group": "Cuckoo",
+    "range": "South and Southeast Asia",
+    "habitat": "Woodland, gardens and cities",
+    "diet": "Fruit and insects",
+    "status": "Check current assessment",
+    "image": "asian-koel",
+    "imageAlt": "Asian koel, Eudynamys scolopaceus, in a natural habitat",
+    "summary": "Asian koel is a cuckoo associated with woodland, gardens and cities. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Eudynamys scolopaceus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "atlantic-canary",
+    "name": "Atlantic canary",
+    "scientific": "Serinus canaria",
+    "group": "Finch",
+    "range": "Macaronesia",
+    "habitat": "Scrub and open woodland",
+    "diet": "Seeds and plant matter",
+    "status": "Check current assessment",
+    "image": "atlantic-canary",
+    "imageAlt": "Atlantic canary, Serinus canaria, in a natural habitat",
+    "summary": "Atlantic canary is a finch associated with scrub and open woodland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Serinus canaria"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "atlantic-puffin",
+    "name": "Atlantic puffin",
+    "scientific": "Fratercula arctica",
+    "group": "Seabird",
+    "range": "North Atlantic",
+    "habitat": "Sea cliffs and open ocean",
+    "diet": "Small fish",
+    "status": "Check current assessment",
+    "image": "atlantic-puffin",
+    "imageAlt": "Atlantic puffin, Fratercula arctica, in a natural habitat",
+    "summary": "Atlantic puffin is a seabird associated with sea cliffs and open ocean. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Fratercula arctica"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "bald-eagle",
+    "name": "Bald eagle",
+    "scientific": "Haliaeetus leucocephalus",
+    "group": "Raptor",
+    "range": "North America",
+    "habitat": "Lakes, rivers and coasts",
+    "diet": "Fish, birds and carrion",
+    "status": "Check current assessment",
+    "image": "bald-eagle",
+    "imageAlt": "Bald eagle, Haliaeetus leucocephalus, in a natural habitat",
+    "summary": "Bald eagle is a raptor associated with lakes, rivers and coasts. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Haliaeetus leucocephalus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "bar-headed-goose",
+    "name": "Bar-headed goose",
+    "scientific": "Anser indicus",
+    "group": "Goose",
+    "range": "Central Asia; migrates across Himalayas",
+    "habitat": "High-altitude lakes and wetlands",
+    "diet": "Grasses and aquatic plants",
+    "status": "Check current assessment",
+    "image": "bar-headed-goose",
+    "imageAlt": "Bar-headed goose, Anser indicus, in a natural habitat",
+    "summary": "Bar-headed goose is a goose associated with high-altitude lakes and wetlands. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Anser indicus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "bar-tailed-godwit",
+    "name": "Bar-tailed godwit",
+    "scientific": "Limosa lapponica",
+    "group": "Shorebird",
+    "range": "Arctic breeding; coastal global flyways",
+    "habitat": "Tundra and tidal flats",
+    "diet": "Worms and other invertebrates",
+    "status": "Check current assessment",
+    "image": "bar-tailed-godwit",
+    "imageAlt": "Bar-tailed godwit, Limosa lapponica, in a natural habitat",
+    "summary": "Bar-tailed godwit is a shorebird associated with tundra and tidal flats. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Limosa lapponica"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "barn-owl",
+    "name": "Barn owl",
+    "scientific": "Tyto alba",
+    "group": "Owl",
+    "range": "Nearly worldwide",
+    "habitat": "Farmland, grassland and buildings",
+    "diet": "Small mammals",
+    "status": "Check current assessment",
+    "image": "barn-owl",
+    "imageAlt": "Barn owl, Tyto alba, in a natural habitat",
+    "summary": "Barn owl is a owl associated with farmland, grassland and buildings. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Tyto alba"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "barn-swallow",
+    "name": "Barn swallow",
+    "scientific": "Hirundo rustica",
+    "group": "Swallow",
+    "range": "Nearly worldwide seasonal range",
+    "habitat": "Open country and human structures",
+    "diet": "Flying insects",
+    "status": "Check current assessment",
+    "image": "barn-swallow",
+    "imageAlt": "Barn swallow, Hirundo rustica, in a natural habitat",
+    "summary": "Barn swallow is a swallow associated with open country and human structures. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Hirundo rustica"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "bearded-vulture",
+    "name": "Bearded vulture",
+    "scientific": "Gypaetus barbatus",
+    "group": "Vulture",
+    "range": "Mountain regions of Europe, Africa and Asia",
+    "habitat": "High mountains",
+    "diet": "Bones and carrion",
+    "status": "Check current assessment",
+    "image": "bearded-vulture",
+    "imageAlt": "Bearded vulture, Gypaetus barbatus, in a natural habitat",
+    "summary": "Bearded vulture is a vulture associated with high mountains. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Gypaetus barbatus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "bee-hummingbird",
+    "name": "Bee hummingbird",
+    "scientific": "Mellisuga helenae",
+    "group": "Hummingbird",
+    "range": "Cuba",
+    "habitat": "Forest edge and gardens",
+    "diet": "Nectar and tiny insects",
+    "status": "Check current assessment",
+    "image": "bee-hummingbird",
+    "imageAlt": "Bee hummingbird, Mellisuga helenae, in a natural habitat",
+    "summary": "Bee hummingbird is a hummingbird associated with forest edge and gardens. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Mellisuga helenae"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "belted-kingfisher",
+    "name": "Belted kingfisher",
+    "scientific": "Megaceryle alcyon",
+    "group": "Kingfisher",
+    "range": "North America",
+    "habitat": "Rivers, lakes and coasts",
+    "diet": "Fish and aquatic prey",
+    "status": "Check current assessment",
+    "image": "belted-kingfisher",
+    "imageAlt": "Belted kingfisher, Megaceryle alcyon, in a natural habitat",
+    "summary": "Belted kingfisher is a kingfisher associated with rivers, lakes and coasts. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Megaceryle alcyon"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "black-drongo",
+    "name": "Black drongo",
+    "scientific": "Dicrurus macrocercus",
+    "group": "Drongo",
+    "range": "South and Southeast Asia",
+    "habitat": "Open farmland, grassland and scrub",
+    "diet": "Insects and other small invertebrates",
+    "status": "Check current assessment",
+    "image": "black-drongo",
+    "imageAlt": "Black drongo, Dicrurus macrocercus, in a natural habitat",
+    "summary": "The Black drongo is a drongo associated with open farmland, grassland and scrub. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Dicrurus macrocercus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "black-kite",
+    "name": "Black kite",
+    "scientific": "Milvus migrans",
+    "group": "Raptor",
+    "range": "Africa, Europe, Asia and Australia",
+    "habitat": "Open country, wetlands and cities",
+    "diet": "Carrion and small prey",
+    "status": "Check current assessment",
+    "image": "black-kite",
+    "imageAlt": "Black kite, Milvus migrans, in a natural habitat",
+    "summary": "Black kite is a raptor associated with open country, wetlands and cities. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Milvus migrans"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "black-skimmer",
+    "name": "Black skimmer",
+    "scientific": "Rynchops niger",
+    "group": "Seabird",
+    "range": "Americas",
+    "habitat": "Coasts, lagoons and rivers",
+    "diet": "Small fish",
+    "status": "Check current assessment",
+    "image": "black-skimmer",
+    "imageAlt": "Black skimmer, Rynchops niger, in a natural habitat",
+    "summary": "Black skimmer is a seabird associated with coasts, lagoons and rivers. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Rynchops niger"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "black-necked-grebe",
+    "name": "Black-necked grebe",
+    "scientific": "Podiceps nigricollis",
+    "group": "Grebe",
+    "range": "Widely distributed across parts of the Americas, Europe, Africa and Asia",
+    "habitat": "Shallow lakes, marshes and coastal lagoons",
+    "diet": "Small fish, aquatic invertebrates and crustaceans",
+    "status": "Check current assessment",
+    "image": "black-necked-grebe",
+    "imageAlt": "Black-necked grebe, Podiceps nigricollis, in a natural habitat",
+    "summary": "The black-necked grebe is a grebe associated with shallow lakes, marshes and coastal lagoons. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Podiceps nigricollis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "black-necked-stork",
+    "name": "Black-necked stork",
+    "scientific": "Ephippiorhynchus asiaticus",
+    "group": "Stork",
+    "range": "South and Southeast Asia",
+    "habitat": "Wetlands and floodplains",
+    "diet": "Fish and aquatic animals",
+    "status": "Check current assessment",
+    "image": "black-necked-stork",
+    "imageAlt": "Black-necked stork, Ephippiorhynchus asiaticus, in a natural habitat",
+    "summary": "Black-necked stork is a stork associated with wetlands and floodplains. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ephippiorhynchus asiaticus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "black-tailed-godwit",
+    "name": "Black-tailed godwit",
+    "scientific": "Limosa limosa",
+    "group": "Shorebird",
+    "range": "Europe and Asia",
+    "habitat": "Wetlands and wet grassland",
+    "diet": "Invertebrates",
+    "status": "Check current assessment",
+    "image": "black-tailed-godwit",
+    "imageAlt": "Black-tailed godwit, Limosa limosa, in a natural habitat",
+    "summary": "Black-tailed godwit is a shorebird associated with wetlands and wet grassland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Limosa limosa"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "black-winged-stilt",
+    "name": "Black-winged stilt",
+    "scientific": "Himantopus himantopus",
+    "group": "Wader",
+    "range": "Warm and temperate regions across several continents",
+    "habitat": "Shallow wetlands, salt pans and flooded fields",
+    "diet": "Aquatic insects, crustaceans and other small invertebrates",
+    "status": "Check current assessment",
+    "image": "black-winged-stilt",
+    "imageAlt": "Black-winged stilt, Himantopus himantopus, in a natural habitat",
+    "summary": "The black-winged stilt is a wader associated with shallow wetlands, salt pans and flooded fields. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Himantopus himantopus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "blue-jay",
+    "name": "Blue jay",
+    "scientific": "Cyanocitta cristata",
+    "group": "Corvid",
+    "range": "Eastern North America",
+    "habitat": "Forest and suburban areas",
+    "diet": "Seeds, nuts and invertebrates",
+    "status": "Check current assessment",
+    "image": "blue-jay",
+    "imageAlt": "Blue jay, Cyanocitta cristata, in a natural habitat",
+    "summary": "Blue jay is a corvid associated with forest and suburban areas. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Cyanocitta cristata"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "blue-tit",
+    "name": "Blue tit",
+    "scientific": "Cyanistes caeruleus",
+    "group": "Tit",
+    "range": "Europe and western Asia",
+    "habitat": "Deciduous woodland and gardens",
+    "diet": "Insects, seeds and nuts",
+    "status": "Check current assessment",
+    "image": "blue-tit",
+    "imageAlt": "Blue tit, Cyanistes caeruleus, in a natural habitat",
+    "summary": "Blue tit is a tit associated with deciduous woodland and gardens. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Cyanistes caeruleus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "blue-and-yellow-macaw",
+    "name": "Blue-and-yellow macaw",
+    "scientific": "Ara ararauna",
+    "group": "Parrot",
+    "range": "South America",
+    "habitat": "Rainforest and palm woodland",
+    "diet": "Seeds, nuts and fruit",
+    "status": "Check current assessment",
+    "image": "blue-and-yellow-macaw",
+    "imageAlt": "Blue-and-yellow macaw, Ara ararauna, in a natural habitat",
+    "summary": "Blue-and-yellow macaw is a parrot associated with rainforest and palm woodland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ara ararauna"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "blue-footed-booby",
+    "name": "Blue-footed booby",
+    "scientific": "Sula nebouxii",
+    "group": "Seabird",
+    "range": "Eastern Pacific coasts and islands",
+    "habitat": "Islands, rocky coasts and offshore waters",
+    "diet": "Fish and squid",
+    "status": "Check current assessment",
+    "image": "blue-footed-booby",
+    "imageAlt": "Blue-footed booby, Sula nebouxii, in a natural habitat",
+    "summary": "The blue-footed booby is a seabird associated with islands, rocky coasts and offshore waters. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Sula nebouxii"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "brown-pelican",
+    "name": "Brown pelican",
+    "scientific": "Pelecanus occidentalis",
+    "group": "Seabird",
+    "range": "Americas",
+    "habitat": "Coasts and estuaries",
+    "diet": "Fish",
+    "status": "Check current assessment",
+    "image": "brown-pelican",
+    "imageAlt": "Brown pelican, Pelecanus occidentalis, in a natural habitat",
+    "summary": "Brown pelican is a seabird associated with coasts and estuaries. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Pelecanus occidentalis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "budgerigar",
+    "name": "Budgerigar",
+    "scientific": "Melopsittacus undulatus",
+    "group": "Parakeet",
+    "range": "Australia",
+    "habitat": "Dry scrub and grassland",
+    "diet": "Grass seeds",
+    "status": "Check current assessment",
+    "image": "budgerigar",
+    "imageAlt": "Budgerigar, Melopsittacus undulatus, in a natural habitat",
+    "summary": "Budgerigar is a parakeet associated with dry scrub and grassland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Melopsittacus undulatus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "burrowing-owl",
+    "name": "Burrowing owl",
+    "scientific": "Athene cunicularia",
+    "group": "Owl",
+    "range": "Americas",
+    "habitat": "Grassland and open dry country",
+    "diet": "Insects and small vertebrates",
+    "status": "Check current assessment",
+    "image": "burrowing-owl",
+    "imageAlt": "Burrowing owl, Athene cunicularia, in a natural habitat",
+    "summary": "Burrowing owl is a owl associated with grassland and open dry country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Athene cunicularia"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "california-condor",
+    "name": "California condor",
+    "scientific": "Gymnogyps californianus",
+    "group": "Vulture",
+    "range": "Western North America",
+    "habitat": "Mountains and open country",
+    "diet": "Carrion",
+    "status": "Critically Endangered",
+    "image": "california-condor",
+    "imageAlt": "California condor, Gymnogyps californianus, in a natural habitat",
+    "summary": "California condor is a vulture associated with mountains and open country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Gymnogyps californianus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "canada-goose",
+    "name": "Canada goose",
+    "scientific": "Branta canadensis",
+    "group": "Goose",
+    "range": "North America; introduced elsewhere",
+    "habitat": "Wetlands, grassland and parks",
+    "diet": "Grasses and aquatic plants",
+    "status": "Check current assessment",
+    "image": "canada-goose",
+    "imageAlt": "Canada goose, Branta canadensis, in a natural habitat",
+    "summary": "Canada goose is a goose associated with wetlands, grassland and parks. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Branta canadensis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "carrion-crow",
+    "name": "Carrion crow",
+    "scientific": "Corvus corone",
+    "group": "Corvid",
+    "range": "Europe and parts of Asia",
+    "habitat": "Farmland, woodland and cities",
+    "diet": "Omnivorous",
+    "status": "Check current assessment",
+    "image": "carrion-crow",
+    "imageAlt": "Carrion crow, Corvus corone, in a natural habitat",
+    "summary": "Carrion crow is a corvid associated with farmland, woodland and cities. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Corvus corone"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "clark-s-nutcracker",
+    "name": "Clark's nutcracker",
+    "scientific": "Nucifraga columbiana",
+    "group": "Corvid",
+    "range": "Western North America",
+    "habitat": "Mountain conifer forest",
+    "diet": "Pine seeds and insects",
+    "status": "Check current assessment",
+    "image": "clark-s-nutcracker",
+    "imageAlt": "Clark's nutcracker, Nucifraga columbiana, in a natural habitat",
+    "summary": "Clark's nutcracker is a corvid associated with mountain conifer forest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Nucifraga columbiana"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "cockatiel",
+    "name": "Cockatiel",
+    "scientific": "Nymphicus hollandicus",
+    "group": "Cockatoo",
+    "range": "Australia",
+    "habitat": "Open woodland and dry country",
+    "diet": "Seeds and grasses",
+    "status": "Check current assessment",
+    "image": "cockatiel",
+    "imageAlt": "Cockatiel, Nymphicus hollandicus, in a natural habitat",
+    "summary": "Cockatiel is a cockatoo associated with open woodland and dry country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Nymphicus hollandicus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-blackbird",
+    "name": "Common blackbird",
+    "scientific": "Turdus merula",
+    "group": "Thrush",
+    "range": "Europe, Asia and North Africa",
+    "habitat": "Woodland, parks and gardens",
+    "diet": "Invertebrates and fruit",
+    "status": "Check current assessment",
+    "image": "common-blackbird",
+    "imageAlt": "Common blackbird, Turdus merula, in a natural habitat",
+    "summary": "Common blackbird is a thrush associated with woodland, parks and gardens. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Turdus merula"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-chaffinch",
+    "name": "Common chaffinch",
+    "scientific": "Fringilla coelebs",
+    "group": "Finch",
+    "range": "Europe, western Asia and North Africa",
+    "habitat": "Woodland and gardens",
+    "diet": "Seeds and invertebrates",
+    "status": "Check current assessment",
+    "image": "common-chaffinch",
+    "imageAlt": "Common chaffinch, Fringilla coelebs, in a natural habitat",
+    "summary": "Common chaffinch is a finch associated with woodland and gardens. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Fringilla coelebs"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-crane",
+    "name": "Common crane",
+    "scientific": "Grus grus",
+    "group": "Crane",
+    "range": "Europe and Asia",
+    "habitat": "Wetlands, moors and farmland",
+    "diet": "Plants, seeds and invertebrates",
+    "status": "Check current assessment",
+    "image": "common-crane",
+    "imageAlt": "Common crane, Grus grus, in a natural habitat",
+    "summary": "Common crane is a crane associated with wetlands, moors and farmland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Grus grus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-cuckoo",
+    "name": "Common cuckoo",
+    "scientific": "Cuculus canorus",
+    "group": "Cuckoo",
+    "range": "Europe and Asia; migratory",
+    "habitat": "Woodland edge and open country",
+    "diet": "Insects, including caterpillars",
+    "status": "Check current assessment",
+    "image": "common-cuckoo",
+    "imageAlt": "Common cuckoo, Cuculus canorus, in a natural habitat",
+    "summary": "Common cuckoo is a cuckoo associated with woodland edge and open country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Cuculus canorus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-kingfisher",
+    "name": "Common kingfisher",
+    "scientific": "Alcedo atthis",
+    "group": "Kingfisher",
+    "range": "Europe, Asia and North Africa",
+    "habitat": "Clear streams and wetlands",
+    "diet": "Small fish and aquatic invertebrates",
+    "status": "Check current assessment",
+    "image": "common-kingfisher",
+    "imageAlt": "Common kingfisher, Alcedo atthis, in a natural habitat",
+    "summary": "Common kingfisher is a kingfisher associated with clear streams and wetlands. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Alcedo atthis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-loon",
+    "name": "Common loon",
+    "scientific": "Gavia immer",
+    "group": "Waterbird",
+    "range": "North America and Greenland",
+    "habitat": "Clear lakes and coastal waters",
+    "diet": "Fish",
+    "status": "Check current assessment",
+    "image": "common-loon",
+    "imageAlt": "Common loon, Gavia immer, in a natural habitat",
+    "summary": "Common loon is a waterbird associated with clear lakes and coastal waters. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Gavia immer"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-myna",
+    "name": "Common myna",
+    "scientific": "Acridotheres tristis",
+    "group": "Myna",
+    "range": "South Asia; introduced widely",
+    "habitat": "Open country and cities",
+    "diet": "Omnivorous",
+    "status": "Check current assessment",
+    "image": "common-myna",
+    "imageAlt": "Common myna, Acridotheres tristis, in a natural habitat",
+    "summary": "Common myna is a myna associated with open country and cities. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Acridotheres tristis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-nightingale",
+    "name": "Common nightingale",
+    "scientific": "Luscinia megarhynchos",
+    "group": "Songbird",
+    "range": "Europe, western and central Asia",
+    "habitat": "Scrub and dense woodland edge",
+    "diet": "Insects and berries",
+    "status": "Check current assessment",
+    "image": "common-nightingale",
+    "imageAlt": "Common nightingale, Luscinia megarhynchos, in a natural habitat",
+    "summary": "Common nightingale is a songbird associated with scrub and dense woodland edge. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Luscinia megarhynchos"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-quail",
+    "name": "Common quail",
+    "scientific": "Coturnix coturnix",
+    "group": "Gamebird",
+    "range": "Europe, Africa and Asia; migratory",
+    "habitat": "Grassland and farmland",
+    "diet": "Seeds and invertebrates",
+    "status": "Check current assessment",
+    "image": "common-quail",
+    "imageAlt": "Common quail, Coturnix coturnix, in a natural habitat",
+    "summary": "Common quail is a gamebird associated with grassland and farmland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Coturnix coturnix"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-raven",
+    "name": "Common raven",
+    "scientific": "Corvus corax",
+    "group": "Corvid",
+    "range": "Northern Hemisphere",
+    "habitat": "Mountains, coasts and varied landscapes",
+    "diet": "Omnivorous",
+    "status": "Check current assessment",
+    "image": "common-raven",
+    "imageAlt": "Common raven, Corvus corax, in a natural habitat",
+    "summary": "Common raven is a corvid associated with mountains, coasts and varied landscapes. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Corvus corax"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-sandpiper",
+    "name": "Common sandpiper",
+    "scientific": "Actitis hypoleucos",
+    "group": "Shorebird",
+    "range": "Europe and Asia; migratory",
+    "habitat": "Rivers, lakes and coasts",
+    "diet": "Invertebrates",
+    "status": "Check current assessment",
+    "image": "common-sandpiper",
+    "imageAlt": "Common sandpiper, Actitis hypoleucos, in a natural habitat",
+    "summary": "Common sandpiper is a shorebird associated with rivers, lakes and coasts. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Actitis hypoleucos"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-starling",
+    "name": "Common starling",
+    "scientific": "Sturnus vulgaris",
+    "group": "Starling",
+    "range": "Europe and western Asia; introduced elsewhere",
+    "habitat": "Grassland, farmland and cities",
+    "diet": "Invertebrates and fruit",
+    "status": "Check current assessment",
+    "image": "common-starling",
+    "imageAlt": "Common starling, Sturnus vulgaris, in a natural habitat",
+    "summary": "Common starling is a starling associated with grassland, farmland and cities. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Sturnus vulgaris"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-swift",
+    "name": "Common swift",
+    "scientific": "Apus apus",
+    "group": "Swift",
+    "range": "Europe and Asia; migratory",
+    "habitat": "Airspace over towns and open country",
+    "diet": "Flying insects",
+    "status": "Check current assessment",
+    "image": "common-swift",
+    "imageAlt": "Common swift, Apus apus, in a natural habitat",
+    "summary": "Common swift is a swift associated with airspace over towns and open country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Apus apus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "common-wood-pigeon",
+    "name": "Common wood pigeon",
+    "scientific": "Columba palumbus",
+    "group": "Pigeon",
+    "range": "Europe and western Asia",
+    "habitat": "Woodland, farmland and cities",
+    "diet": "Seeds, leaves and fruit",
+    "status": "Check current assessment",
+    "image": "common-wood-pigeon",
+    "imageAlt": "Common wood pigeon, Columba palumbus, in a natural habitat",
+    "summary": "Common wood pigeon is a pigeon associated with woodland, farmland and cities. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Columba palumbus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "crested-auklet",
+    "name": "Crested auklet",
+    "scientific": "Aethia cristatella",
+    "group": "Seabird",
+    "range": "North Pacific",
+    "habitat": "Rocky islands and ocean",
+    "diet": "Small marine invertebrates",
+    "status": "Check current assessment",
+    "image": "crested-auklet",
+    "imageAlt": "Crested auklet, Aethia cristatella, in a natural habitat",
+    "summary": "Crested auklet is a seabird associated with rocky islands and ocean. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Aethia cristatella"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "dodo",
+    "name": "Dodo",
+    "scientific": "Raphus cucullatus",
+    "group": "Extinct bird",
+    "range": "Mauritius (extinct)",
+    "habitat": "Historical island forest",
+    "diet": "Likely fruit and plant material; details uncertain",
+    "status": "Extinct",
+    "image": "dodo",
+    "imageAlt": "Dodo, Raphus cucullatus, in a natural habitat",
+    "summary": "Dodo is a extinct bird associated with historical island forest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Raphus cucullatus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "egyptian-vulture",
+    "name": "Egyptian vulture",
+    "scientific": "Neophron percnopterus",
+    "group": "Vulture",
+    "range": "Southern Europe, Africa and Asia",
+    "habitat": "Open dry country and cliffs",
+    "diet": "Carrion and small animals",
+    "status": "Check current assessment",
+    "image": "egyptian-vulture",
+    "imageAlt": "Egyptian vulture, Neophron percnopterus, in a natural habitat",
+    "summary": "Egyptian vulture is a vulture associated with open dry country and cliffs. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Neophron percnopterus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "elephant-bird",
+    "name": "Elephant bird",
+    "scientific": "Aepyornithidae",
+    "group": "Extinct bird group",
+    "range": "Madagascar (extinct)",
+    "habitat": "Historical island habitats",
+    "diet": "Likely plant matter; species varied",
+    "status": "Extinct",
+    "image": "elephant-bird",
+    "imageAlt": "Elephant bird, Aepyornithidae, in a natural habitat",
+    "summary": "Elephant bird is a extinct bird group associated with historical island habitats. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Aepyornithidae"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "emperor-penguin",
+    "name": "Emperor penguin",
+    "scientific": "Aptenodytes forsteri",
+    "group": "Penguin",
+    "range": "Antarctica",
+    "habitat": "Sea ice and Southern Ocean",
+    "diet": "Fish, squid and krill",
+    "status": "Check current assessment",
+    "image": "emperor-penguin",
+    "imageAlt": "Emperor penguin, Aptenodytes forsteri, in a natural habitat",
+    "summary": "Emperor penguin is a penguin associated with sea ice and southern ocean. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Aptenodytes forsteri"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "emu",
+    "name": "Emu",
+    "scientific": "Dromaius novaehollandiae",
+    "group": "Flightless bird",
+    "range": "Australia",
+    "habitat": "Open woodland and grassland",
+    "diet": "Plants, fruit and invertebrates",
+    "status": "Check current assessment",
+    "image": "emu",
+    "imageAlt": "Emu, Dromaius novaehollandiae, in a natural habitat",
+    "summary": "Emu is a flightless bird associated with open woodland and grassland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Dromaius novaehollandiae"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "eurasian-eagle-owl",
+    "name": "Eurasian eagle-owl",
+    "scientific": "Bubo bubo",
+    "group": "Owl",
+    "range": "Europe and Asia",
+    "habitat": "Cliffs, woodland and open country",
+    "diet": "Mammals and birds",
+    "status": "Check current assessment",
+    "image": "eurasian-eagle-owl",
+    "imageAlt": "Eurasian eagle-owl, Bubo bubo, in a natural habitat",
+    "summary": "Eurasian eagle-owl is a owl associated with cliffs, woodland and open country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Bubo bubo"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "eurasian-jay",
+    "name": "Eurasian jay",
+    "scientific": "Garrulus glandarius",
+    "group": "Corvid",
+    "range": "Europe and Asia",
+    "habitat": "Broadleaf and mixed woodland",
+    "diet": "Acorns, seeds and invertebrates",
+    "status": "Check current assessment",
+    "image": "eurasian-jay",
+    "imageAlt": "Eurasian jay, Garrulus glandarius, in a natural habitat",
+    "summary": "Eurasian jay is a corvid associated with broadleaf and mixed woodland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Garrulus glandarius"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "eurasian-magpie",
+    "name": "Eurasian magpie",
+    "scientific": "Pica pica",
+    "group": "Corvid",
+    "range": "Europe, North Africa and Asia",
+    "habitat": "Open woodland and urban edges",
+    "diet": "Omnivorous",
+    "status": "Check current assessment",
+    "image": "eurasian-magpie",
+    "imageAlt": "Eurasian magpie, Pica pica, in a natural habitat",
+    "summary": "Eurasian magpie is a corvid associated with open woodland and urban edges. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Pica pica"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "european-bee-eater",
+    "name": "European bee-eater",
+    "scientific": "Merops apiaster",
+    "group": "Bee-eater",
+    "range": "Europe, Africa and western Asia",
+    "habitat": "Open country and river banks",
+    "diet": "Flying insects",
+    "status": "Check current assessment",
+    "image": "european-bee-eater",
+    "imageAlt": "European bee-eater, Merops apiaster, in a natural habitat",
+    "summary": "European bee-eater is a bee-eater associated with open country and river banks. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Merops apiaster"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "european-robin",
+    "name": "European robin",
+    "scientific": "Erithacus rubecula",
+    "group": "Songbird",
+    "range": "Europe and nearby regions",
+    "habitat": "Woodland, gardens and hedgerows",
+    "diet": "Invertebrates and fruit",
+    "status": "Check current assessment",
+    "image": "european-robin",
+    "imageAlt": "European robin, Erithacus rubecula, in a natural habitat",
+    "summary": "European robin is a songbird associated with woodland, gardens and hedgerows. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Erithacus rubecula"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "golden-eagle",
+    "name": "Golden eagle",
+    "scientific": "Aquila chrysaetos",
+    "group": "Raptor",
+    "range": "Northern Hemisphere",
+    "habitat": "Mountains, cliffs and open country",
+    "diet": "Mammals and birds",
+    "status": "Check current assessment",
+    "image": "golden-eagle",
+    "imageAlt": "Golden eagle, Aquila chrysaetos, in a natural habitat",
+    "summary": "Golden eagle is a raptor associated with mountains, cliffs and open country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Aquila chrysaetos"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "golden-pheasant",
+    "name": "Golden pheasant",
+    "scientific": "Chrysolophus pictus",
+    "group": "Pheasant",
+    "range": "China; introduced populations elsewhere",
+    "habitat": "Forest and dense scrub",
+    "diet": "Seeds, shoots and invertebrates",
+    "status": "Check current assessment",
+    "image": "golden-pheasant",
+    "imageAlt": "Golden pheasant, Chrysolophus pictus, in a natural habitat",
+    "summary": "Golden pheasant is a pheasant associated with forest and dense scrub. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Chrysolophus pictus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "goldfinch",
+    "name": "Goldfinch",
+    "scientific": "Carduelis carduelis",
+    "group": "Finch",
+    "range": "Europe, western Asia and North Africa",
+    "habitat": "Open woodland, gardens and farmland",
+    "diet": "Seeds, especially thistles",
+    "status": "Check current assessment",
+    "image": "goldfinch",
+    "imageAlt": "Goldfinch, Carduelis carduelis, in a natural habitat",
+    "summary": "Goldfinch is a finch associated with open woodland, gardens and farmland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Carduelis carduelis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "great-auk",
+    "name": "Great auk",
+    "scientific": "Pinguinus impennis",
+    "group": "Extinct bird",
+    "range": "North Atlantic (extinct)",
+    "habitat": "Rocky islands and cold coastal seas",
+    "diet": "Fish and marine prey",
+    "status": "Extinct",
+    "image": "great-auk",
+    "imageAlt": "Great auk, Pinguinus impennis, in a natural habitat",
+    "summary": "Great auk is a extinct bird associated with rocky islands and cold coastal seas. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Pinguinus impennis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "great-blue-heron",
+    "name": "Great blue heron",
+    "scientific": "Ardea herodias",
+    "group": "Heron",
+    "range": "North America and nearby regions",
+    "habitat": "Wetlands, rivers and coasts",
+    "diet": "Fish and aquatic animals",
+    "status": "Check current assessment",
+    "image": "great-blue-heron",
+    "imageAlt": "Great blue heron, Ardea herodias, in a natural habitat",
+    "summary": "Great blue heron is a heron associated with wetlands, rivers and coasts. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ardea herodias"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "great-crested-grebe",
+    "name": "Great crested grebe",
+    "scientific": "Podiceps cristatus",
+    "group": "Waterbird",
+    "range": "Europe, Asia and Africa",
+    "habitat": "Lakes and wetlands",
+    "diet": "Fish and aquatic invertebrates",
+    "status": "Check current assessment",
+    "image": "great-crested-grebe",
+    "imageAlt": "Great crested grebe, Podiceps cristatus, in a natural habitat",
+    "summary": "Great crested grebe is a waterbird associated with lakes and wetlands. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Podiceps cristatus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "great-egret",
+    "name": "Great egret",
+    "scientific": "Ardea alba",
+    "group": "Egret",
+    "range": "Nearly worldwide",
+    "habitat": "Wetlands and shallow water",
+    "diet": "Fish and aquatic invertebrates",
+    "status": "Check current assessment",
+    "image": "great-egret",
+    "imageAlt": "Great egret, Ardea alba, in a natural habitat",
+    "summary": "Great egret is a egret associated with wetlands and shallow water. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ardea alba"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "great-grey-owl",
+    "name": "Great grey owl",
+    "scientific": "Strix nebulosa",
+    "group": "Owl",
+    "range": "Boreal Northern Hemisphere",
+    "habitat": "Boreal forest and forest edge",
+    "diet": "Small mammals",
+    "status": "Check current assessment",
+    "image": "great-grey-owl",
+    "imageAlt": "Great grey owl, Strix nebulosa, in a natural habitat",
+    "summary": "Great grey owl is a owl associated with boreal forest and forest edge. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Strix nebulosa"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "great-hornbill",
+    "name": "Great hornbill",
+    "scientific": "Buceros bicornis",
+    "group": "Hornbill",
+    "range": "South and Southeast Asia",
+    "habitat": "Large tropical forests",
+    "diet": "Fruit and small animals",
+    "status": "Check current assessment",
+    "image": "great-hornbill",
+    "imageAlt": "Great hornbill, Buceros bicornis, in a natural habitat",
+    "summary": "Great hornbill is a hornbill associated with large tropical forests. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Buceros bicornis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "great-horned-owl",
+    "name": "Great horned owl",
+    "scientific": "Bubo virginianus",
+    "group": "Owl",
+    "range": "Americas",
+    "habitat": "Forests, deserts and urban edges",
+    "diet": "Mammals and birds",
+    "status": "Check current assessment",
+    "image": "great-horned-owl",
+    "imageAlt": "Great horned owl, Bubo virginianus, in a natural habitat",
+    "summary": "Great horned owl is a owl associated with forests, deserts and urban edges. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Bubo virginianus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "great-indian-bustard",
+    "name": "Great Indian bustard",
+    "scientific": "Ardeotis nigriceps",
+    "group": "Bustard",
+    "range": "India",
+    "habitat": "Arid grassland and scrub",
+    "diet": "Insects, seeds and small animals",
+    "status": "Critically Endangered",
+    "image": "great-indian-bustard",
+    "imageAlt": "Great Indian bustard, Ardeotis nigriceps, in a natural habitat",
+    "summary": "Great Indian bustard is a bustard associated with arid grassland and scrub. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ardeotis nigriceps"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "great-skua",
+    "name": "Great skua",
+    "scientific": "Stercorarius skua",
+    "group": "Seabird",
+    "range": "North Atlantic",
+    "habitat": "Ocean and coastal moorland",
+    "diet": "Fish, carrion and food taken from other birds",
+    "status": "Check current assessment",
+    "image": "great-skua",
+    "imageAlt": "Great skua, Stercorarius skua, in a natural habitat",
+    "summary": "Great skua is a seabird associated with ocean and coastal moorland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Stercorarius skua"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "great-spotted-woodpecker",
+    "name": "Great spotted woodpecker",
+    "scientific": "Dendrocopos major",
+    "group": "Woodpecker",
+    "range": "Europe and Asia",
+    "habitat": "Woodland and parks",
+    "diet": "Insects, seeds and nuts",
+    "status": "Check current assessment",
+    "image": "great-spotted-woodpecker",
+    "imageAlt": "Great spotted woodpecker, Dendrocopos major, in a natural habitat",
+    "summary": "Great spotted woodpecker is a woodpecker associated with woodland and parks. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Dendrocopos major"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "great-tit",
+    "name": "Great tit",
+    "scientific": "Parus major",
+    "group": "Tit",
+    "range": "Europe, North Africa and Asia",
+    "habitat": "Woodland, parks and gardens",
+    "diet": "Insects, seeds and nuts",
+    "status": "Check current assessment",
+    "image": "great-tit",
+    "imageAlt": "Great tit, Parus major, in a natural habitat",
+    "summary": "Great tit is a tit associated with woodland, parks and gardens. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Parus major"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "greater-adjutant",
+    "name": "Greater adjutant",
+    "scientific": "Leptoptilos dubius",
+    "group": "Stork",
+    "range": "South and Southeast Asia",
+    "habitat": "Wetlands and open landscapes",
+    "diet": "Carrion and animal prey",
+    "status": "Check current assessment",
+    "image": "greater-adjutant",
+    "imageAlt": "Greater adjutant, Leptoptilos dubius, in a natural habitat",
+    "summary": "Greater adjutant is a stork associated with wetlands and open landscapes. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Leptoptilos dubius"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "greater-flamingo",
+    "name": "Greater flamingo",
+    "scientific": "Phoenicopterus roseus",
+    "group": "Flamingo",
+    "range": "Africa, southern Europe and Asia",
+    "habitat": "Saline lagoons and shallow lakes",
+    "diet": "Algae and small invertebrates",
+    "status": "Check current assessment",
+    "image": "greater-flamingo",
+    "imageAlt": "Greater flamingo, Phoenicopterus roseus, in a natural habitat",
+    "summary": "Greater flamingo is a flamingo associated with saline lagoons and shallow lakes. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Phoenicopterus roseus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "greater-rhea",
+    "name": "Greater rhea",
+    "scientific": "Rhea americana",
+    "group": "Flightless bird",
+    "range": "South America",
+    "habitat": "Grassland and savanna",
+    "diet": "Plants, seeds and small animals",
+    "status": "Check current assessment",
+    "image": "greater-rhea",
+    "imageAlt": "Greater rhea, Rhea americana, in a natural habitat",
+    "summary": "Greater rhea is a flightless bird associated with grassland and savanna. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Rhea americana"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "greater-roadrunner",
+    "name": "Greater roadrunner",
+    "scientific": "Geococcyx californianus",
+    "group": "Cuckoo",
+    "range": "Southwestern United States and Mexico",
+    "habitat": "Desert scrub and open country",
+    "diet": "Insects, reptiles and small animals",
+    "status": "Check current assessment",
+    "image": "greater-roadrunner",
+    "imageAlt": "Greater roadrunner, Geococcyx californianus, in a natural habitat",
+    "summary": "Greater roadrunner is a cuckoo associated with desert scrub and open country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Geococcyx californianus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "green-woodpecker",
+    "name": "Green woodpecker",
+    "scientific": "Picus viridis",
+    "group": "Woodpecker",
+    "range": "Europe and western Asia",
+    "habitat": "Open woodland, parks and grassland edges",
+    "diet": "Ants and other invertebrates",
+    "status": "Check current assessment",
+    "image": "green-woodpecker",
+    "imageAlt": "Green woodpecker, Picus viridis, in a natural habitat",
+    "summary": "Green woodpecker is a woodpecker associated with open woodland, parks and grassland edges. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Picus viridis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "grey-crowned-crane",
+    "name": "Grey crowned crane",
+    "scientific": "Balearica regulorum",
+    "group": "Crane",
+    "range": "Eastern and southern Africa",
+    "habitat": "Wetlands and grassland",
+    "diet": "Plants, seeds and small animals",
+    "status": "Check current assessment",
+    "image": "grey-crowned-crane",
+    "imageAlt": "Grey crowned crane, Balearica regulorum, in a natural habitat",
+    "summary": "Grey crowned crane is a crane associated with wetlands and grassland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Balearica regulorum"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "grey-heron",
+    "name": "Grey heron",
+    "scientific": "Ardea cinerea",
+    "group": "Heron",
+    "range": "Europe, Africa and Asia",
+    "habitat": "Wetlands and waterways",
+    "diet": "Fish and small vertebrates",
+    "status": "Check current assessment",
+    "image": "grey-heron",
+    "imageAlt": "Grey heron, Ardea cinerea, in a natural habitat",
+    "summary": "Grey heron is a heron associated with wetlands and waterways. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ardea cinerea"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "haast-s-eagle",
+    "name": "Haast's eagle",
+    "scientific": "Hieraaetus moorei",
+    "group": "Extinct raptor",
+    "range": "New Zealand (extinct)",
+    "habitat": "Forests and open landscapes",
+    "diet": "Large birds including moa",
+    "status": "Extinct",
+    "image": "haast-s-eagle",
+    "imageAlt": "Haast's eagle, Hieraaetus moorei, in a natural habitat",
+    "summary": "Haast's eagle is a extinct raptor associated with forests and open landscapes. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Hieraaetus moorei"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "harpy-eagle",
+    "name": "Harpy eagle",
+    "scientific": "Harpia harpyja",
+    "group": "Raptor",
+    "range": "Central and South American forests",
+    "habitat": "Tropical rainforest",
+    "diet": "Arboreal mammals and birds",
+    "status": "Check current assessment",
+    "image": "harpy-eagle",
+    "imageAlt": "Harpy eagle, Harpia harpyja, in a natural habitat",
+    "summary": "Harpy eagle is a raptor associated with tropical rainforest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Harpia harpyja"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "hoatzin",
+    "name": "Hoatzin",
+    "scientific": "Opisthocomus hoazin",
+    "group": "Hoatzin",
+    "range": "Amazon and Orinoco basins",
+    "habitat": "Riverine vegetation and swamps",
+    "diet": "Leaves and other plant matter",
+    "status": "Check current assessment",
+    "image": "hoatzin",
+    "imageAlt": "Hoatzin, Opisthocomus hoazin, in a natural habitat",
+    "summary": "Hoatzin is a hoatzin associated with riverine vegetation and swamps. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Opisthocomus hoazin"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "hoopoe",
+    "name": "Hoopoe",
+    "scientific": "Upupa epops",
+    "group": "Hoopoe",
+    "range": "Europe, Africa and Asia",
+    "habitat": "Open woodland and farmland",
+    "diet": "Invertebrates",
+    "status": "Check current assessment",
+    "image": "hoopoe",
+    "imageAlt": "Hoopoe, Upupa epops, in a natural habitat",
+    "summary": "Hoopoe is a hoopoe associated with open woodland and farmland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Upupa epops"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "house-martin",
+    "name": "House martin",
+    "scientific": "Delichon urbicum",
+    "group": "Swallow",
+    "range": "Europe and Asia; migratory",
+    "habitat": "Open country and settlements",
+    "diet": "Flying insects",
+    "status": "Check current assessment",
+    "image": "house-martin",
+    "imageAlt": "House martin, Delichon urbicum, in a natural habitat",
+    "summary": "House martin is a swallow associated with open country and settlements. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Delichon urbicum"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "house-sparrow",
+    "name": "House sparrow",
+    "scientific": "Passer domesticus",
+    "group": "Sparrow",
+    "range": "Introduced widely; native range Eurasia",
+    "habitat": "Settlements and farmland",
+    "diet": "Seeds and scraps; insects for young",
+    "status": "Check current assessment",
+    "image": "house-sparrow",
+    "imageAlt": "House sparrow, Passer domesticus, in a natural habitat",
+    "summary": "House sparrow is a sparrow associated with settlements and farmland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Passer domesticus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "hyacinth-macaw",
+    "name": "Hyacinth macaw",
+    "scientific": "Anodorhynchus hyacinthinus",
+    "group": "Parrot",
+    "range": "Central South America",
+    "habitat": "Palm savanna and woodland",
+    "diet": "Palm nuts",
+    "status": "Check current assessment",
+    "image": "hyacinth-macaw",
+    "imageAlt": "Hyacinth macaw, Anodorhynchus hyacinthinus, in a natural habitat",
+    "summary": "Hyacinth macaw is a parrot associated with palm savanna and woodland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Anodorhynchus hyacinthinus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "indian-paradise-flycatcher",
+    "name": "Indian paradise flycatcher",
+    "scientific": "Terpsiphone paradisi",
+    "group": "Flycatcher",
+    "range": "South Asia and parts of Central and Southeast Asia",
+    "habitat": "Woodland, forest edges and well-wooded gardens",
+    "diet": "Flying insects",
+    "status": "Check current assessment",
+    "image": "indian-paradise-flycatcher",
+    "imageAlt": "Indian paradise flycatcher, Terpsiphone paradisi, in a natural habitat",
+    "summary": "The Indian paradise flycatcher is a flycatcher associated with woodland, forest edges and well-wooded gardens. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Terpsiphone paradisi"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "indian-peafowl",
+    "name": "Indian peafowl",
+    "scientific": "Pavo cristatus",
+    "group": "Pheasant",
+    "range": "Indian subcontinent; introduced elsewhere",
+    "habitat": "Forest edge and farmland",
+    "diet": "Seeds, fruit and small animals",
+    "status": "Check current assessment",
+    "image": "indian-peafowl",
+    "imageAlt": "Indian peafowl, Pavo cristatus, in a natural habitat",
+    "summary": "Indian peafowl is a pheasant associated with forest edge and farmland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Pavo cristatus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "indian-roller",
+    "name": "Indian roller",
+    "scientific": "Coracias benghalensis",
+    "group": "Roller",
+    "range": "Indian subcontinent and nearby parts of Asia",
+    "habitat": "Open country, farmland and woodland edges",
+    "diet": "Large insects and other small animals",
+    "status": "Check current assessment",
+    "image": "indian-roller",
+    "imageAlt": "Indian roller, Coracias benghalensis, in a natural habitat",
+    "summary": "The Indian roller is a roller associated with open country, farmland and woodland edges. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Coracias benghalensis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "ivory-billed-woodpecker",
+    "name": "Ivory-billed woodpecker",
+    "scientific": "Campephilus principalis",
+    "group": "Woodpecker",
+    "range": "Southeastern United States and Cuba",
+    "habitat": "Old-growth forest",
+    "diet": "Wood-boring insects",
+    "status": "Check current assessment",
+    "image": "ivory-billed-woodpecker",
+    "imageAlt": "Ivory-billed woodpecker, Campephilus principalis, in a natural habitat",
+    "summary": "Ivory-billed woodpecker is a woodpecker; status uncertain associated with old-growth forest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Campephilus principalis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "kea",
+    "name": "Kea",
+    "scientific": "Nestor notabilis",
+    "group": "Parrot",
+    "range": "New Zealand South Island",
+    "habitat": "Alpine and subalpine landscapes",
+    "diet": "Plants, invertebrates and opportunistic foods",
+    "status": "Check current assessment",
+    "image": "kea",
+    "imageAlt": "Kea, Nestor notabilis, in a natural habitat",
+    "summary": "Kea is a parrot associated with alpine and subalpine landscapes. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Nestor notabilis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "killdeer",
+    "name": "Killdeer",
+    "scientific": "Charadrius vociferus",
+    "group": "Shorebird",
+    "range": "North America",
+    "habitat": "Shorelines, fields and gravel areas",
+    "diet": "Insects and invertebrates",
+    "status": "Check current assessment",
+    "image": "killdeer",
+    "imageAlt": "Killdeer, Charadrius vociferus, in a natural habitat",
+    "summary": "Killdeer is a shorebird associated with shorelines, fields and gravel areas. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Charadrius vociferus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "king-penguin",
+    "name": "King penguin",
+    "scientific": "Aptenodytes patagonicus",
+    "group": "Penguin",
+    "range": "Subantarctic islands",
+    "habitat": "Coastal colonies and ocean",
+    "diet": "Fish and squid",
+    "status": "Check current assessment",
+    "image": "king-penguin",
+    "imageAlt": "King penguin, Aptenodytes patagonicus, in a natural habitat",
+    "summary": "King penguin is a penguin associated with coastal colonies and ocean. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Aptenodytes patagonicus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "kori-bustard",
+    "name": "Kori bustard",
+    "scientific": "Ardeotis kori",
+    "group": "Bustard",
+    "range": "Eastern and southern Africa",
+    "habitat": "Savanna and grassland",
+    "diet": "Insects, small vertebrates and plants",
+    "status": "Check current assessment",
+    "image": "kori-bustard",
+    "imageAlt": "Kori bustard, Ardeotis kori, in a natural habitat",
+    "summary": "Kori bustard is a bustard associated with savanna and grassland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ardeotis kori"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "kakapo",
+    "name": "Kākāpō",
+    "scientific": "Strigops habroptilus",
+    "group": "Parrot",
+    "range": "New Zealand (managed populations)",
+    "habitat": "Forest and scrub",
+    "diet": "Plants, seeds and fruit",
+    "status": "Critically Endangered",
+    "image": "kakapo",
+    "imageAlt": "Kākāpō, Strigops habroptilus, in a natural habitat",
+    "summary": "Kākāpō is a parrot associated with forest and scrub. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Strigops habroptilus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "laughing-dove",
+    "name": "Laughing dove",
+    "scientific": "Spilopelia senegalensis",
+    "group": "Dove",
+    "range": "Africa, Middle East and South Asia",
+    "habitat": "Dry scrub and settlements",
+    "diet": "Seeds",
+    "status": "Check current assessment",
+    "image": "laughing-dove",
+    "imageAlt": "Laughing dove, Spilopelia senegalensis, in a natural habitat",
+    "summary": "Laughing dove is a dove associated with dry scrub and settlements. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Spilopelia senegalensis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "laughing-kookaburra",
+    "name": "Laughing kookaburra",
+    "scientific": "Dacelo novaeguineae",
+    "group": "Kingfisher",
+    "range": "Eastern Australia; introduced elsewhere",
+    "habitat": "Open forest and woodland",
+    "diet": "Invertebrates and small vertebrates",
+    "status": "Check current assessment",
+    "image": "laughing-kookaburra",
+    "imageAlt": "Laughing kookaburra, Dacelo novaeguineae, in a natural habitat",
+    "summary": "Laughing kookaburra is a kingfisher associated with open forest and woodland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Dacelo novaeguineae"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "lilac-breasted-roller",
+    "name": "Lilac-breasted roller",
+    "scientific": "Coracias caudatus",
+    "group": "Roller",
+    "range": "Eastern and southern Africa",
+    "habitat": "Savanna and open woodland",
+    "diet": "Insects and small vertebrates",
+    "status": "Check current assessment",
+    "image": "lilac-breasted-roller",
+    "imageAlt": "Lilac-breasted roller, Coracias caudatus, in a natural habitat",
+    "summary": "Lilac-breasted roller is a roller associated with savanna and open woodland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Coracias caudatus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "little-bustard",
+    "name": "Little bustard",
+    "scientific": "Tetrax tetrax",
+    "group": "Bustard",
+    "range": "Europe and western Asia",
+    "habitat": "Open grassland and farmland",
+    "diet": "Plants and invertebrates",
+    "status": "Check current assessment",
+    "image": "little-bustard",
+    "imageAlt": "Little bustard, Tetrax tetrax, in a natural habitat",
+    "summary": "Little bustard is a bustard associated with open grassland and farmland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Tetrax tetrax"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "little-owl",
+    "name": "Little owl",
+    "scientific": "Athene noctua",
+    "group": "Owl",
+    "range": "Europe, North Africa and Asia",
+    "habitat": "Open woodland and farmland",
+    "diet": "Invertebrates and small vertebrates",
+    "status": "Check current assessment",
+    "image": "little-owl",
+    "imageAlt": "Little owl, Athene noctua, in a natural habitat",
+    "summary": "Little owl is a owl associated with open woodland and farmland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Athene noctua"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "little-penguin",
+    "name": "Little penguin",
+    "scientific": "Eudyptula minor",
+    "group": "Penguin",
+    "range": "Southern Australia and New Zealand",
+    "habitat": "Coasts and nearshore ocean",
+    "diet": "Small fish and squid",
+    "status": "Check current assessment",
+    "image": "little-penguin",
+    "imageAlt": "Little penguin, Eudyptula minor, in a natural habitat",
+    "summary": "Little penguin is a penguin associated with coasts and nearshore ocean. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Eudyptula minor"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "magnificent-frigatebird",
+    "name": "Magnificent frigatebird",
+    "scientific": "Fregata magnificens",
+    "group": "Seabird",
+    "range": "Tropical Atlantic and Pacific coasts",
+    "habitat": "Tropical coasts and islands",
+    "diet": "Fish and food taken from other seabirds",
+    "status": "Check current assessment",
+    "image": "magnificent-frigatebird",
+    "imageAlt": "Magnificent frigatebird, Fregata magnificens, in a natural habitat",
+    "summary": "Magnificent frigatebird is a seabird associated with tropical coasts and islands. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Fregata magnificens"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "mallard",
+    "name": "Mallard",
+    "scientific": "Anas platyrhynchos",
+    "group": "Duck",
+    "range": "Northern Hemisphere; introduced widely",
+    "habitat": "Wetlands, lakes and parks",
+    "diet": "Aquatic plants and invertebrates",
+    "status": "Check current assessment",
+    "image": "mallard",
+    "imageAlt": "Mallard, Anas platyrhynchos, in a natural habitat",
+    "summary": "Mallard is a duck associated with wetlands, lakes and parks. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Anas platyrhynchos"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "mandarin-duck",
+    "name": "Mandarin duck",
+    "scientific": "Aix galericulata",
+    "group": "Duck",
+    "range": "East Asia; introduced populations elsewhere",
+    "habitat": "Wooded wetlands",
+    "diet": "Seeds, plants and invertebrates",
+    "status": "Check current assessment",
+    "image": "mandarin-duck",
+    "imageAlt": "Mandarin duck, Aix galericulata, in a natural habitat",
+    "summary": "Mandarin duck is a duck associated with wooded wetlands. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Aix galericulata"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "marabou-stork",
+    "name": "Marabou stork",
+    "scientific": "Leptoptilos crumenifer",
+    "group": "Stork",
+    "range": "Sub-Saharan Africa",
+    "habitat": "Savanna, wetlands and settlements",
+    "diet": "Carrion and animal prey",
+    "status": "Check current assessment",
+    "image": "marabou-stork",
+    "imageAlt": "Marabou stork, Leptoptilos crumenifer, in a natural habitat",
+    "summary": "Marabou stork is a stork associated with savanna, wetlands and settlements. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Leptoptilos crumenifer"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "moa",
+    "name": "Moa",
+    "scientific": "Dinornithiformes",
+    "group": "Extinct bird group",
+    "range": "New Zealand (extinct)",
+    "habitat": "Forests, shrublands and grasslands",
+    "diet": "Plants; varied by species",
+    "status": "Extinct",
+    "image": "moa",
+    "imageAlt": "Moa, Dinornithiformes, in a natural habitat",
+    "summary": "Moa is a extinct bird group associated with forests, shrublands and grasslands. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Dinornithiformes"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "monk-parakeet",
+    "name": "Monk parakeet",
+    "scientific": "Myiopsitta monachus",
+    "group": "Parrot",
+    "range": "South America; introduced elsewhere",
+    "habitat": "Open woodland and urban areas",
+    "diet": "Seeds, fruit and vegetation",
+    "status": "Check current assessment",
+    "image": "monk-parakeet",
+    "imageAlt": "Monk parakeet, Myiopsitta monachus, in a natural habitat",
+    "summary": "Monk parakeet is a parrot associated with open woodland and urban areas. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Myiopsitta monachus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "mute-swan",
+    "name": "Mute swan",
+    "scientific": "Cygnus olor",
+    "group": "Waterfowl",
+    "range": "Europe and central Asia; introduced elsewhere",
+    "habitat": "Lakes, rivers and estuaries",
+    "diet": "Aquatic plants",
+    "status": "Check current assessment",
+    "image": "mute-swan",
+    "imageAlt": "Mute swan, Cygnus olor, in a natural habitat",
+    "summary": "Mute swan is a waterfowl associated with lakes, rivers and estuaries. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Cygnus olor"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "new-caledonian-crow",
+    "name": "New Caledonian crow",
+    "scientific": "Corvus moneduloides",
+    "group": "Corvid",
+    "range": "New Caledonia",
+    "habitat": "Forest",
+    "diet": "Invertebrates and other foods",
+    "status": "Check current assessment",
+    "image": "new-caledonian-crow",
+    "imageAlt": "New Caledonian crow, Corvus moneduloides, in a natural habitat",
+    "summary": "New Caledonian crow is a corvid associated with forest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Corvus moneduloides"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "nicobar-pigeon",
+    "name": "Nicobar pigeon",
+    "scientific": "Caloenas nicobarica",
+    "group": "Pigeon",
+    "range": "Southeast Asian islands",
+    "habitat": "Forest on islands",
+    "diet": "Seeds and fruit",
+    "status": "Check current assessment",
+    "image": "nicobar-pigeon",
+    "imageAlt": "Nicobar pigeon, Caloenas nicobarica, in a natural habitat",
+    "summary": "Nicobar pigeon is a pigeon associated with forest on islands. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Caloenas nicobarica"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "north-island-brown-kiwi",
+    "name": "North Island brown kiwi",
+    "scientific": "Apteryx mantelli",
+    "group": "Flightless bird",
+    "range": "New Zealand North Island",
+    "habitat": "Forest and scrub",
+    "diet": "Soil invertebrates",
+    "status": "Check current assessment",
+    "image": "north-island-brown-kiwi",
+    "imageAlt": "North Island brown kiwi, Apteryx mantelli, in a natural habitat",
+    "summary": "North Island brown kiwi is a flightless bird associated with forest and scrub. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Apteryx mantelli"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "northern-cardinal",
+    "name": "Northern cardinal",
+    "scientific": "Cardinalis cardinalis",
+    "group": "Songbird",
+    "range": "North America",
+    "habitat": "Shrubland, woodland and gardens",
+    "diet": "Seeds, fruit and insects",
+    "status": "Check current assessment",
+    "image": "northern-cardinal",
+    "imageAlt": "Northern cardinal, Cardinalis cardinalis, in a natural habitat",
+    "summary": "Northern cardinal is a songbird associated with shrubland, woodland and gardens. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Cardinalis cardinalis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "northern-flicker",
+    "name": "Northern flicker",
+    "scientific": "Colaptes auratus",
+    "group": "Woodpecker",
+    "range": "North America",
+    "habitat": "Woodland, open country and suburbs",
+    "diet": "Ants and insects",
+    "status": "Check current assessment",
+    "image": "northern-flicker",
+    "imageAlt": "Northern flicker, Colaptes auratus, in a natural habitat",
+    "summary": "Northern flicker is a woodpecker associated with woodland, open country and suburbs. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Colaptes auratus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "northern-gannet",
+    "name": "Northern gannet",
+    "scientific": "Morus bassanus",
+    "group": "Seabird",
+    "range": "North Atlantic",
+    "habitat": "Coastal cliffs and open sea",
+    "diet": "Fish",
+    "status": "Check current assessment",
+    "image": "northern-gannet",
+    "imageAlt": "Northern gannet, Morus bassanus, in a natural habitat",
+    "summary": "Northern gannet is a seabird associated with coastal cliffs and open sea. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Morus bassanus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "northern-pintail",
+    "name": "Northern pintail",
+    "scientific": "Anas acuta",
+    "group": "Duck",
+    "range": "Nearly worldwide seasonal range",
+    "habitat": "Shallow wetlands and tundra pools",
+    "diet": "Seeds and aquatic invertebrates",
+    "status": "Check current assessment",
+    "image": "northern-pintail",
+    "imageAlt": "Northern pintail, Anas acuta, in a natural habitat",
+    "summary": "Northern pintail is a duck associated with shallow wetlands and tundra pools. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Anas acuta"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "osprey",
+    "name": "Osprey",
+    "scientific": "Pandion haliaetus",
+    "group": "Raptor",
+    "range": "Nearly worldwide",
+    "habitat": "Coasts, lakes and rivers",
+    "diet": "Fish",
+    "status": "Check current assessment",
+    "image": "osprey",
+    "imageAlt": "Osprey, Pandion haliaetus, in a natural habitat",
+    "summary": "Osprey is a raptor associated with coasts, lakes and rivers. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Pandion haliaetus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "ostrich",
+    "name": "Ostrich",
+    "scientific": "Struthio camelus",
+    "group": "Flightless bird",
+    "range": "Africa",
+    "habitat": "Savanna and open dry country",
+    "diet": "Plants, seeds and invertebrates",
+    "status": "Check current assessment",
+    "image": "ostrich",
+    "imageAlt": "Ostrich, Struthio camelus, in a natural habitat",
+    "summary": "Ostrich is a flightless bird associated with savanna and open dry country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Struthio camelus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "pallas-s-fish-eagle",
+    "name": "Pallas's fish eagle",
+    "scientific": "Haliaeetus leucoryphus",
+    "group": "Raptor",
+    "range": "South and Central Asia",
+    "habitat": "Lakes and large rivers",
+    "diet": "Fish and waterbirds",
+    "status": "Check current assessment",
+    "image": "pallas-s-fish-eagle",
+    "imageAlt": "Pallas's fish eagle, Haliaeetus leucoryphus, in a natural habitat",
+    "summary": "Pallas's fish eagle is a raptor associated with lakes and large rivers. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Haliaeetus leucoryphus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "passenger-pigeon",
+    "name": "Passenger pigeon",
+    "scientific": "Ectopistes migratorius",
+    "group": "Extinct bird",
+    "range": "North America (extinct)",
+    "habitat": "Historical eastern forests",
+    "diet": "Seeds, nuts and fruit",
+    "status": "Extinct",
+    "image": "passenger-pigeon",
+    "imageAlt": "Passenger pigeon, Ectopistes migratorius, in a natural habitat",
+    "summary": "Passenger pigeon is a extinct bird associated with historical eastern forests. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ectopistes migratorius"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "peregrine-falcon",
+    "name": "Peregrine falcon",
+    "scientific": "Falco peregrinus",
+    "group": "Falcon",
+    "range": "Nearly worldwide",
+    "habitat": "Cliffs and urban structures",
+    "diet": "Birds caught in flight",
+    "status": "Check current assessment",
+    "image": "peregrine-falcon",
+    "imageAlt": "Peregrine falcon, Falco peregrinus, in a natural habitat",
+    "summary": "Peregrine falcon is a falcon associated with cliffs and urban structures. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Falco peregrinus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "pied-avocet",
+    "name": "Pied avocet",
+    "scientific": "Recurvirostra avosetta",
+    "group": "Shorebird",
+    "range": "Europe, Africa and Asia",
+    "habitat": "Shallow wetlands and lagoons",
+    "diet": "Aquatic invertebrates",
+    "status": "Check current assessment",
+    "image": "pied-avocet",
+    "imageAlt": "Pied avocet, Recurvirostra avosetta, in a natural habitat",
+    "summary": "Pied avocet is a shorebird associated with shallow wetlands and lagoons. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Recurvirostra avosetta"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "pileated-woodpecker",
+    "name": "Pileated woodpecker",
+    "scientific": "Dryocopus pileatus",
+    "group": "Woodpecker",
+    "range": "North America",
+    "habitat": "Mature forest and wooded suburbs",
+    "diet": "Insects and fruit",
+    "status": "Check current assessment",
+    "image": "pileated-woodpecker",
+    "imageAlt": "Pileated woodpecker, Dryocopus pileatus, in a natural habitat",
+    "summary": "Pileated woodpecker is a woodpecker associated with mature forest and wooded suburbs. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Dryocopus pileatus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "rainbow-lorikeet",
+    "name": "Rainbow lorikeet",
+    "scientific": "Trichoglossus moluccanus",
+    "group": "Parrot",
+    "range": "Australia",
+    "habitat": "Woodland and coastal forest",
+    "diet": "Nectar, pollen and fruit",
+    "status": "Check current assessment",
+    "image": "rainbow-lorikeet",
+    "imageAlt": "Rainbow lorikeet, Trichoglossus moluccanus, in a natural habitat",
+    "summary": "Rainbow lorikeet is a parrot associated with woodland and coastal forest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Trichoglossus moluccanus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "red-kite",
+    "name": "Red kite",
+    "scientific": "Milvus milvus",
+    "group": "Raptor",
+    "range": "Europe and nearby regions",
+    "habitat": "Woodland, farmland and open country",
+    "diet": "Carrion and small prey",
+    "status": "Check current assessment",
+    "image": "red-kite",
+    "imageAlt": "Red kite, Milvus milvus, in a natural habitat",
+    "summary": "Red kite is a raptor associated with woodland, farmland and open country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Milvus milvus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "red-knot",
+    "name": "Red knot",
+    "scientific": "Calidris canutus",
+    "group": "Shorebird",
+    "range": "Arctic breeding; global coastal migration",
+    "habitat": "Tundra and tidal flats",
+    "diet": "Marine invertebrates",
+    "status": "Check current assessment",
+    "image": "red-knot",
+    "imageAlt": "Red knot, Calidris canutus, in a natural habitat",
+    "summary": "Red knot is a shorebird associated with tundra and tidal flats. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Calidris canutus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "red-tailed-hawk",
+    "name": "Red-tailed hawk",
+    "scientific": "Buteo jamaicensis",
+    "group": "Raptor",
+    "range": "North America",
+    "habitat": "Woodland edges and open country",
+    "diet": "Small mammals and birds",
+    "status": "Check current assessment",
+    "image": "red-tailed-hawk",
+    "imageAlt": "Red-tailed hawk, Buteo jamaicensis, in a natural habitat",
+    "summary": "Red-tailed hawk is a raptor associated with woodland edges and open country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Buteo jamaicensis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "red-wattled-lapwing",
+    "name": "Red-wattled lapwing",
+    "scientific": "Vanellus indicus",
+    "group": "Wader",
+    "range": "South Asia and parts of western Asia",
+    "habitat": "Wetlands, fields and open ground near water",
+    "diet": "Insects, worms and other small invertebrates",
+    "status": "Check current assessment",
+    "image": "red-wattled-lapwing",
+    "imageAlt": "Red-wattled lapwing, Vanellus indicus, in a natural habitat",
+    "summary": "The Red-wattled lapwing is a wader associated with wetlands, fields and open ground near water. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Vanellus indicus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "resplendent-quetzal",
+    "name": "Resplendent quetzal",
+    "scientific": "Pharomachrus mocinno",
+    "group": "Trogon",
+    "range": "Central America",
+    "habitat": "Montane cloud forest",
+    "diet": "Fruit and invertebrates",
+    "status": "Check current assessment",
+    "image": "resplendent-quetzal",
+    "imageAlt": "Resplendent quetzal, Pharomachrus mocinno, in a natural habitat",
+    "summary": "Resplendent quetzal is a trogon associated with montane cloud forest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Pharomachrus mocinno"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "rhinoceros-hornbill",
+    "name": "Rhinoceros hornbill",
+    "scientific": "Buceros rhinoceros",
+    "group": "Hornbill",
+    "range": "Southeast Asia",
+    "habitat": "Tropical rainforest",
+    "diet": "Fruit and small animals",
+    "status": "Check current assessment",
+    "image": "rhinoceros-hornbill",
+    "imageAlt": "Rhinoceros hornbill, Buceros rhinoceros, in a natural habitat",
+    "summary": "Rhinoceros hornbill is a hornbill associated with tropical rainforest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Buceros rhinoceros"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "ring-necked-pheasant",
+    "name": "Ring-necked pheasant",
+    "scientific": "Phasianus colchicus",
+    "group": "Gamebird",
+    "range": "Asia; introduced widely",
+    "habitat": "Farmland and grassland",
+    "diet": "Seeds, plants and invertebrates",
+    "status": "Check current assessment",
+    "image": "ring-necked-pheasant",
+    "imageAlt": "Ring-necked pheasant, Phasianus colchicus, in a natural habitat",
+    "summary": "Ring-necked pheasant is a gamebird associated with farmland and grassland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Phasianus colchicus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "rock-pigeon",
+    "name": "Rock pigeon",
+    "scientific": "Columba livia",
+    "group": "Pigeon",
+    "range": "Native range Europe, North Africa and Asia; introduced worldwide",
+    "habitat": "Cliffs and cities",
+    "diet": "Seeds and grain",
+    "status": "Check current assessment",
+    "image": "rock-pigeon",
+    "imageAlt": "Rock pigeon, Columba livia, in a natural habitat",
+    "summary": "Rock pigeon is a pigeon associated with cliffs and cities. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Columba livia"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "roseate-spoonbill",
+    "name": "Roseate spoonbill",
+    "scientific": "Platalea ajaja",
+    "group": "Waterbird",
+    "range": "Americas",
+    "habitat": "Shallow wetlands and lagoons",
+    "diet": "Small fish and invertebrates",
+    "status": "Check current assessment",
+    "image": "roseate-spoonbill",
+    "imageAlt": "Roseate spoonbill, Platalea ajaja, in a natural habitat",
+    "summary": "Roseate spoonbill is a waterbird associated with shallow wetlands and lagoons. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Platalea ajaja"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "ruby-throated-hummingbird",
+    "name": "Ruby-throated hummingbird",
+    "scientific": "Archilochus colubris",
+    "group": "Hummingbird",
+    "range": "North America; migrates to Central America",
+    "habitat": "Gardens, woodland and forest edge",
+    "diet": "Nectar and small insects",
+    "status": "Check current assessment",
+    "image": "ruby-throated-hummingbird",
+    "imageAlt": "Ruby-throated hummingbird, Archilochus colubris, in a natural habitat",
+    "summary": "Ruby-throated hummingbird is a hummingbird associated with gardens, woodland and forest edge. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Archilochus colubris"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "sandhill-crane",
+    "name": "Sandhill crane",
+    "scientific": "Antigone canadensis",
+    "group": "Crane",
+    "range": "North America and northeastern Asia",
+    "habitat": "Wetlands and open fields",
+    "diet": "Plants, grains and invertebrates",
+    "status": "Check current assessment",
+    "image": "sandhill-crane",
+    "imageAlt": "Sandhill crane, Antigone canadensis, in a natural habitat",
+    "summary": "Sandhill crane is a crane associated with wetlands and open fields. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Antigone canadensis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "sarus-crane",
+    "name": "Sarus crane",
+    "scientific": "Antigone antigone",
+    "group": "Crane",
+    "range": "South and Southeast Asia, with a separate Australian population",
+    "habitat": "Shallow wetlands, marshes and wet agricultural land",
+    "diet": "Plant material, insects and small animals",
+    "status": "Check current assessment",
+    "image": "sarus-crane",
+    "imageAlt": "Sarus crane, Antigone antigone, in a natural habitat",
+    "summary": "The Sarus crane is a crane associated with shallow wetlands, marshes and wet agricultural land. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Antigone antigone"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "scarlet-ibis",
+    "name": "Scarlet ibis",
+    "scientific": "Eudocimus ruber",
+    "group": "Ibis",
+    "range": "Northern South America and Caribbean",
+    "habitat": "Mangroves and wetlands",
+    "diet": "Crustaceans and aquatic invertebrates",
+    "status": "Check current assessment",
+    "image": "scarlet-ibis",
+    "imageAlt": "Scarlet ibis, Eudocimus ruber, in a natural habitat",
+    "summary": "Scarlet ibis is a ibis associated with mangroves and wetlands. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Eudocimus ruber"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "scarlet-macaw",
+    "name": "Scarlet macaw",
+    "scientific": "Ara macao",
+    "group": "Parrot",
+    "range": "Central and South America",
+    "habitat": "Tropical forest",
+    "diet": "Fruits, nuts and seeds",
+    "status": "Check current assessment",
+    "image": "scarlet-macaw",
+    "imageAlt": "Scarlet macaw, Ara macao, in a natural habitat",
+    "summary": "Scarlet macaw is a parrot associated with tropical forest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ara macao"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "secretarybird",
+    "name": "Secretarybird",
+    "scientific": "Sagittarius serpentarius",
+    "group": "Raptor",
+    "range": "Sub-Saharan Africa",
+    "habitat": "Open savanna and grassland",
+    "diet": "Snakes and other small animals",
+    "status": "Check current assessment",
+    "image": "secretarybird",
+    "imageAlt": "Secretarybird, Sagittarius serpentarius, in a natural habitat",
+    "summary": "Secretarybird is a raptor associated with open savanna and grassland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Sagittarius serpentarius"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "shoebill",
+    "name": "Shoebill",
+    "scientific": "Balaeniceps rex",
+    "group": "Waterbird",
+    "range": "East-central African wetlands",
+    "habitat": "Papyrus swamps and marshes",
+    "diet": "Fish and aquatic vertebrates",
+    "status": "Check current assessment",
+    "image": "shoebill",
+    "imageAlt": "Shoebill, Balaeniceps rex, in a natural habitat",
+    "summary": "Shoebill is a waterbird associated with papyrus swamps and marshes. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Balaeniceps rex"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "snow-petrel",
+    "name": "Snow petrel",
+    "scientific": "Pagodroma nivea",
+    "group": "Seabird",
+    "range": "Antarctic region",
+    "habitat": "Ice-free coasts and Southern Ocean",
+    "diet": "Fish, krill and carrion",
+    "status": "Check current assessment",
+    "image": "snow-petrel",
+    "imageAlt": "Snow petrel, Pagodroma nivea, in a natural habitat",
+    "summary": "Snow petrel is a seabird associated with ice-free coasts and southern ocean. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Pagodroma nivea"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "snowy-owl",
+    "name": "Snowy owl",
+    "scientific": "Bubo scandiacus",
+    "group": "Owl",
+    "range": "Arctic regions",
+    "habitat": "Tundra and coastal open country",
+    "diet": "Lemmings and birds",
+    "status": "Check current assessment",
+    "image": "snowy-owl",
+    "imageAlt": "Snowy owl, Bubo scandiacus, in a natural habitat",
+    "summary": "Snowy owl is a owl associated with tundra and coastal open country. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Bubo scandiacus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "southern-cassowary",
+    "name": "Southern cassowary",
+    "scientific": "Casuarius casuarius",
+    "group": "Flightless bird",
+    "range": "New Guinea and northeastern Australia",
+    "habitat": "Tropical rainforest",
+    "diet": "Fruit and some invertebrates",
+    "status": "Check current assessment",
+    "image": "southern-cassowary",
+    "imageAlt": "Southern cassowary, Casuarius casuarius, in a natural habitat",
+    "summary": "Southern cassowary is a flightless bird associated with tropical rainforest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Casuarius casuarius"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "spoon-billed-sandpiper",
+    "name": "Spoon-billed sandpiper",
+    "scientific": "Calidris pygmaea",
+    "group": "Shorebird",
+    "range": "Northeast Asia; migratory",
+    "habitat": "Coastal mudflats and tundra",
+    "diet": "Small invertebrates",
+    "status": "Critically Endangered",
+    "image": "spoon-billed-sandpiper",
+    "imageAlt": "Spoon-billed sandpiper, Calidris pygmaea, in a natural habitat",
+    "summary": "Spoon-billed sandpiper is a shorebird associated with coastal mudflats and tundra. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Calidris pygmaea"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "spot-billed-pelican",
+    "name": "Spot-billed pelican",
+    "scientific": "Pelecanus philippensis",
+    "group": "Pelican",
+    "range": "South and Southeast Asia",
+    "habitat": "Lakes, marshes, lagoons and estuaries",
+    "diet": "Fish and other aquatic prey",
+    "status": "Check current assessment",
+    "image": "spot-billed-pelican",
+    "imageAlt": "Spot-billed pelican, Pelecanus philippensis, in a natural habitat",
+    "summary": "The Spot-billed pelican is a pelican associated with lakes, marshes, lagoons and estuaries. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Pelecanus philippensis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "sulphur-crested-cockatoo",
+    "name": "Sulphur-crested cockatoo",
+    "scientific": "Cacatua galerita",
+    "group": "Cockatoo",
+    "range": "Australia and nearby islands",
+    "habitat": "Woodland and urban areas",
+    "diet": "Seeds, nuts and roots",
+    "status": "Check current assessment",
+    "image": "sulphur-crested-cockatoo",
+    "imageAlt": "Sulphur-crested cockatoo, Cacatua galerita, in a natural habitat",
+    "summary": "Sulphur-crested cockatoo is a cockatoo associated with woodland and urban areas. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Cacatua galerita"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "superb-lyrebird",
+    "name": "Superb lyrebird",
+    "scientific": "Menura novaehollandiae",
+    "group": "Songbird",
+    "range": "Southeastern Australia",
+    "habitat": "Moist forest",
+    "diet": "Invertebrates and soil animals",
+    "status": "Check current assessment",
+    "image": "superb-lyrebird",
+    "imageAlt": "Superb lyrebird, Menura novaehollandiae, in a natural habitat",
+    "summary": "Superb lyrebird is a songbird associated with moist forest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Menura novaehollandiae"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "superb-starling",
+    "name": "Superb starling",
+    "scientific": "Lamprotornis superbus",
+    "group": "Starling",
+    "range": "East Africa",
+    "habitat": "Savanna and scrub",
+    "diet": "Insects and fruit",
+    "status": "Check current assessment",
+    "image": "superb-starling",
+    "imageAlt": "Superb starling, Lamprotornis superbus, in a natural habitat",
+    "summary": "Superb starling is a starling associated with savanna and scrub. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Lamprotornis superbus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "sword-billed-hummingbird",
+    "name": "Sword-billed hummingbird",
+    "scientific": "Ensifera ensifera",
+    "group": "Hummingbird",
+    "range": "Andes of South America",
+    "habitat": "Montane forest",
+    "diet": "Nectar and insects",
+    "status": "Check current assessment",
+    "image": "sword-billed-hummingbird",
+    "imageAlt": "Sword-billed hummingbird, Ensifera ensifera, in a natural habitat",
+    "summary": "Sword-billed hummingbird is a hummingbird associated with montane forest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ensifera ensifera"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "tawny-owl",
+    "name": "Tawny owl",
+    "scientific": "Strix aluco",
+    "group": "Owl",
+    "range": "Europe and western Asia",
+    "habitat": "Woodland and parks",
+    "diet": "Small mammals and birds",
+    "status": "Check current assessment",
+    "image": "tawny-owl",
+    "imageAlt": "Tawny owl, Strix aluco, in a natural habitat",
+    "summary": "Tawny owl is a owl associated with woodland and parks. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Strix aluco"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "toco-toucan",
+    "name": "Toco toucan",
+    "scientific": "Ramphastos toco",
+    "group": "Toucan",
+    "range": "Central South America",
+    "habitat": "Woodland and forest edge",
+    "diet": "Fruit, insects and small animals",
+    "status": "Check current assessment",
+    "image": "toco-toucan",
+    "imageAlt": "Toco toucan, Ramphastos toco, in a natural habitat",
+    "summary": "Toco toucan is a toucan associated with woodland and forest edge. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ramphastos toco"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "trumpeter-swan",
+    "name": "Trumpeter swan",
+    "scientific": "Cygnus buccinator",
+    "group": "Waterfowl",
+    "range": "North America",
+    "habitat": "Wetlands and lakes",
+    "diet": "Aquatic plants",
+    "status": "Check current assessment",
+    "image": "trumpeter-swan",
+    "imageAlt": "Trumpeter swan, Cygnus buccinator, in a natural habitat",
+    "summary": "Trumpeter swan is a waterfowl associated with wetlands and lakes. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Cygnus buccinator"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "turkey-vulture",
+    "name": "Turkey vulture",
+    "scientific": "Cathartes aura",
+    "group": "Vulture",
+    "range": "Americas",
+    "habitat": "Open country, woodland and coasts",
+    "diet": "Carrion",
+    "status": "Check current assessment",
+    "image": "turkey-vulture",
+    "imageAlt": "Turkey vulture, Cathartes aura, in a natural habitat",
+    "summary": "Turkey vulture is a vulture associated with open country, woodland and coasts. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Cathartes aura"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "victoria-crowned-pigeon",
+    "name": "Victoria crowned pigeon",
+    "scientific": "Goura victoria",
+    "group": "Pigeon",
+    "range": "New Guinea",
+    "habitat": "Lowland forest",
+    "diet": "Fallen fruit and seeds",
+    "status": "Check current assessment",
+    "image": "victoria-crowned-pigeon",
+    "imageAlt": "Victoria crowned pigeon, Goura victoria, in a natural habitat",
+    "summary": "Victoria crowned pigeon is a pigeon associated with lowland forest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Goura victoria"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "wandering-albatross",
+    "name": "Wandering albatross",
+    "scientific": "Diomedea exulans",
+    "group": "Seabird",
+    "range": "Southern Ocean",
+    "habitat": "Open ocean and remote islands",
+    "diet": "Squid and fish",
+    "status": "Check current assessment",
+    "image": "wandering-albatross",
+    "imageAlt": "Wandering albatross, Diomedea exulans, in a natural habitat",
+    "summary": "Wandering albatross is a seabird associated with open ocean and remote islands. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Diomedea exulans"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "white-stork",
+    "name": "White stork",
+    "scientific": "Ciconia ciconia",
+    "group": "Stork",
+    "range": "Europe, Africa and western Asia",
+    "habitat": "Wetlands, grassland and farmland",
+    "diet": "Invertebrates and small vertebrates",
+    "status": "Check current assessment",
+    "image": "white-stork",
+    "imageAlt": "White stork, Ciconia ciconia, in a natural habitat",
+    "summary": "White stork is a stork associated with wetlands, grassland and farmland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ciconia ciconia"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "white-tailed-eagle",
+    "name": "White-tailed eagle",
+    "scientific": "Haliaeetus albicilla",
+    "group": "Raptor",
+    "range": "Europe and northern Asia",
+    "habitat": "Coasts, lakes and rivers",
+    "diet": "Fish, birds and carrion",
+    "status": "Check current assessment",
+    "image": "white-tailed-eagle",
+    "imageAlt": "White-tailed eagle, Haliaeetus albicilla, in a natural habitat",
+    "summary": "White-tailed eagle is a raptor associated with coasts, lakes and rivers. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Haliaeetus albicilla"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "white-throated-kingfisher",
+    "name": "White-throated kingfisher",
+    "scientific": "Halcyon smyrnensis",
+    "group": "Kingfisher",
+    "range": "South and Southeast Asia",
+    "habitat": "Open country, wetlands, gardens and settlements",
+    "diet": "Large insects, fish and small vertebrates",
+    "status": "Check current assessment",
+    "image": "white-throated-kingfisher",
+    "imageAlt": "White-throated kingfisher, Halcyon smyrnensis, in a natural habitat",
+    "summary": "The White-throated kingfisher is a kingfisher associated with open country, wetlands, gardens and settlements. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Halcyon smyrnensis"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "whooping-crane",
+    "name": "Whooping crane",
+    "scientific": "Grus americana",
+    "group": "Crane",
+    "range": "North America",
+    "habitat": "Wetlands and grassland",
+    "diet": "Crustaceans, plants and small vertebrates",
+    "status": "Check current assessment",
+    "image": "whooping-crane",
+    "imageAlt": "Whooping crane, Grus americana, in a natural habitat",
+    "summary": "Whooping crane is a crane associated with wetlands and grassland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Grus americana"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "wild-turkey",
+    "name": "Wild turkey",
+    "scientific": "Meleagris gallopavo",
+    "group": "Gamebird",
+    "range": "North America",
+    "habitat": "Woodland and open forest",
+    "diet": "Seeds, nuts and invertebrates",
+    "status": "Check current assessment",
+    "image": "wild-turkey",
+    "imageAlt": "Wild turkey, Meleagris gallopavo, in a natural habitat",
+    "summary": "Wild turkey is a gamebird associated with woodland and open forest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Meleagris gallopavo"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "willow-tit",
+    "name": "Willow tit",
+    "scientific": "Poecile montanus",
+    "group": "Tit",
+    "range": "Northern Eurasia",
+    "habitat": "Boreal and mixed woodland",
+    "diet": "Insects and seeds",
+    "status": "Check current assessment",
+    "image": "willow-tit",
+    "imageAlt": "Willow tit, Poecile montanus, in a natural habitat",
+    "summary": "Willow tit is a tit associated with boreal and mixed woodland. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Poecile montanus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "wompoo-fruit-dove",
+    "name": "Wompoo fruit dove",
+    "scientific": "Ptilinopus magnificus",
+    "group": "Pigeon",
+    "range": "Eastern Australia and New Guinea",
+    "habitat": "Rainforest",
+    "diet": "Fruit",
+    "status": "Check current assessment",
+    "image": "wompoo-fruit-dove",
+    "imageAlt": "Wompoo fruit dove, Ptilinopus magnificus, in a natural habitat",
+    "summary": "Wompoo fruit dove is a pigeon associated with rainforest. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Ptilinopus magnificus"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "wood-duck",
+    "name": "Wood duck",
+    "scientific": "Aix sponsa",
+    "group": "Duck",
+    "range": "North America",
+    "habitat": "Wooded wetlands",
+    "diet": "Seeds, plants and invertebrates",
+    "status": "Check current assessment",
+    "image": "wood-duck",
+    "imageAlt": "Wood duck, Aix sponsa, in a natural habitat",
+    "summary": "Wood duck is a duck associated with wooded wetlands. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Aix sponsa"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  },
+  {
+    "slug": "zebra-finch",
+    "name": "Zebra finch",
+    "scientific": "Taeniopygia guttata",
+    "group": "Finch",
+    "range": "Australia",
+    "habitat": "Dry grassland and scrub",
+    "diet": "Grass seeds",
+    "status": "Check current assessment",
+    "image": "zebra-finch",
+    "imageAlt": "Zebra finch, Taeniopygia guttata, in a natural habitat",
+    "summary": "Zebra finch is a finch associated with dry grassland and scrub. Its ecology, distribution and identification are best understood alongside seasonal variation and local habitat conditions.",
+    "taxonomy": {
+      "class": "Aves",
+      "scientificName": "Taeniopygia guttata"
+    },
+    "metadata": {
+      "recordType": "educational species profile",
+      "reviewStatus": "introductory summary; verify current taxonomy and conservation assessment",
+      "lastReviewed": "2026-10-22",
+      "sources": [
+        "https://birdsoftheworld.org/",
+        "https://www.iucnredlist.org/",
+        "https://datazone.birdlife.org/"
+      ]
+    }
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "siteName": "The World of Birds",
+  "edition": "Massive Education Edition",
+  "siteDescription": "A large educational bird encyclopedia covering global bird diversity, anatomy, evolution, behaviour, habitats, migration, ecology, field methods and conservation.",
+  "defaultLanguage": "en",
+  "primaryAudience": [
+    "students",
+    "educators",
+    "birdwatchers",
+    "nature-curious readers"
+  ],
+  "contentCollections": {
+    "birdCatalogue": "birds.json",
+    "learningLibrary": "topics.json",
+    "imageFilenameList": "IMAGE-FILE-LIST.txt",
+    "imageChecklistHtml": "../public/img/IMAGE-DOWNLOAD-LIST.html",
+    "imageChecklistCsv": "../public/img/IMAGE-DOWNLOAD-LIST.csv"
+  },
+  "counts": {
+    "catalogueBirdProfiles": 170,
+    "learningModules": 38,
+    "originalLongFormSpeciesSpotlights": 12
+  },
+  "imagePolicy": {
+    "directory": "public/img",
+    "supportedPhotoExtensions": [
+      "webp",
+      "jpg",
+      "jpeg",
+      "png",
+      "avif"
+    ],
+    "filenameRule": "Use the exact image key from content/birds.json, e.g. common-kingfisher.jpg.",
+    "fallback": "another-local-raster-photo-or-empty-image-area",
+    "remoteImagesRequired": false
+  },
+  "metadataPolicy": {
+    "speciesStatus": "Use check-current-assessment unless a preliminary label is explicitly included; verify current IUCN/BirdLife assessments before citing.",
+    "rangeAndDiet": "Broad educational summaries, not exhaustive regional records.",
+    "lastCatalogueReview": "2026-10-22"
+  },
+  "referenceSources": [
+    {
+      "name": "Birds of the World",
+      "url": "https://birdsoftheworld.org/"
+    },
+    {
+      "name": "IUCN Red List",
+      "url": "https://www.iucnredlist.org/"
+    },
+    {
+      "name": "BirdLife DataZone",
+      "url": "https://datazone.birdlife.org/"
+    },
+    {
+      "name": "eBird",
+      "url": "https://ebird.org/"
+    },
+    {
+      "name": "Cornell Lab of Ornithology",
+      "url": "https://www.birds.cornell.edu/home/"
+    }
+  ]
+}
