@@ -602,3 +602,31 @@
   };
   [topicSearch, topicCategory].filter(Boolean).forEach((el) => el.addEventListener(el.tagName === 'INPUT' ? 'input' : 'change', filterTopics));
 })();
+
+// Sticky topbar gains a subtle shadow once the page scrolls, for depth.
+(() => {
+  const topbar = document.querySelector('.topbar');
+  if (!topbar) return;
+  const onScroll = () => {
+    if (window.scrollY > 6) topbar.classList.add('is-scrolled');
+    else topbar.classList.remove('is-scrolled');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+
+// Friendly, front-end-only newsletter sign-up confirmation (no data leaves the browser).
+(() => {
+  const form = document.getElementById('newsletterForm');
+  const feedback = document.getElementById('newsletterFeedback');
+  if (!form || !feedback) return;
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const email = document.getElementById('newsletterEmail');
+    if (!email || !email.checkValidity()) { email?.reportValidity(); return; }
+    feedback.textContent = `Thanks — we'll send field notes to ${email.value}.`;
+    feedback.classList.add('is-shown');
+    form.querySelector('button').disabled = true;
+    email.value = '';
+  });
+})();
